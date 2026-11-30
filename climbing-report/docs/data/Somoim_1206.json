@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-06",
-  "collected_at": "2026-11-30T18:07+09:00",
+  "collected_at": "2026-12-01T06:33+09:00",
   "crews": 134,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 11,
-   "events_at_gyms": 10,
-   "gyms": 9,
-   "joined_total": 27
+   "events_total": 12,
+   "events_at_gyms": 11,
+   "gyms": 10,
+   "joined_total": 32
   }
  },
  "gyms": [
@@ -37,6 +37,58 @@
    "total": {
     "events": 1,
     "joined": 6
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "GGI-045",
+   "name": "퍼즐클라이밍",
+   "sido": "경기",
+   "sigungu": "남양주시",
+   "lat": 37.614275,
+   "lng": 127.154011,
+   "day": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "더클라이머"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-019",
+   "name": "알레클라임 강동점",
+   "sido": "서울",
+   "sigungu": "강동구",
+   "lat": 37.53657,
+   "lng": 127.137838,
+   "day": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "👑 WEE 클라이밍 크루 👑"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
    },
    "mix": false
   },
@@ -68,32 +120,6 @@
    "mix": false
   },
   {
-   "gym_id": "GGI-045",
-   "name": "퍼즐클라이밍",
-   "sido": "경기",
-   "sigungu": "남양주시",
-   "lat": 37.614275,
-   "lng": 127.154011,
-   "day": {
-    "events": 1,
-    "joined": 4,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "더클라이머"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 4
-   },
-   "mix": false
-  },
-  {
    "gym_id": "SEL-146",
    "name": "손상원 클라이밍짐 을지로점",
    "sido": "서울",
@@ -116,32 +142,6 @@
    "total": {
     "events": 1,
     "joined": 4
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "SEL-019",
-   "name": "알레클라임 강동점",
-   "sido": "서울",
-   "sigungu": "강동구",
-   "lat": 37.53657,
-   "lng": 127.137838,
-   "day": {
-    "events": 1,
-    "joined": 2,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "👑 WEE 클라이밍 크루 👑"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 2
    },
    "mix": false
   },
@@ -248,6 +248,32 @@
     "joined": 1
    },
    "mix": false
+  },
+  {
+   "gym_id": "SEL-125",
+   "name": "더클라임 문래점",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "lat": 37.520567,
+   "lng": 126.895005,
+   "day": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "[신생]해라클라이밍"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
   }
  ],
  "events": [
@@ -266,7 +292,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "18:08:03"
+   "seen_at": "06:33:48"
   },
   {
    "key": "d5080f80-5c59-11ef-866f-0ac1fc6d3adb1|1100|주말클×더클라이머",
@@ -278,12 +304,12 @@
    "slot": "day",
    "title": "주말클×더클라이머",
    "place_raw": "다산퍼즐",
-   "joined": 4,
+   "joined": 5,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-045",
    "gym_name": "퍼즐클라이밍",
-   "seen_at": "18:07:46"
+   "seen_at": "06:33:34"
   },
   {
    "key": "b61f64d7-d551-4925-b72c-4728827774df1|1159|강동알레 주말15,000! 뉴비환영",
@@ -295,12 +321,12 @@
    "slot": "day",
    "title": "강동알레 주말15,000! 뉴비환영",
    "place_raw": "알레클라임 강동",
-   "joined": 2,
+   "joined": 5,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-019",
    "gym_name": "알레클라임 강동점",
-   "seen_at": "18:07:55"
+   "seen_at": "06:33:39"
   },
   {
    "key": "4517f26f-7590-4fe5-95d4-939a25129fe71|1200|95 건강하자...",
@@ -317,7 +343,7 @@
    "place_type": "암장",
    "gym_id": "SEL-146",
    "gym_name": "손상원 클라이밍짐 을지로점",
-   "seen_at": "18:07:43"
+   "seen_at": "06:33:28"
   },
   {
    "key": "39b9b128-61e5-11ea-81ba-0a02a41a0f5a1|1300|12월 정모 및 연말식사",
@@ -334,7 +360,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "18:07:51"
+   "seen_at": "06:33:36"
   },
   {
    "key": "5fcf0b33-eed4-4be2-9d11-b261bd219ff01|1300|이수의 봄",
@@ -351,7 +377,24 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "18:08:06"
+   "seen_at": "06:33:51"
+  },
+  {
+   "key": "3a87e03a-8c7d-41cd-883d-1f68e390e3a41|1300|더클라임 문래",
+   "date": 20261206,
+   "crew_id": "3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
+   "crew": "[신생]해라클라이밍",
+   "crew_url": "https://www.somoim.co.kr/3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
+   "time": "13:00",
+   "slot": "day",
+   "title": "더클라임 문래",
+   "place_raw": "더클라임 문래",
+   "joined": 1,
+   "capacity": 6,
+   "place_type": "암장",
+   "gym_id": "SEL-125",
+   "gym_name": "더클라임 문래점",
+   "seen_at": "06:33:54"
   },
   {
    "key": "8cdb8056-69e7-11eb-9d66-0aedd13079e41|1330|실내리드벙(북한산 우이)",
@@ -368,7 +411,7 @@
    "place_type": "암장",
    "gym_id": "SEL-025",
    "gym_name": "북한산국제클라이밍센터",
-   "seen_at": "18:07:53"
+   "seen_at": "06:33:38"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1330|더클 성수 주말클",
@@ -385,7 +428,7 @@
    "place_type": "암장",
    "gym_id": "SEL-105",
    "gym_name": "더클라임 성수점",
-   "seen_at": "18:07:54"
+   "seen_at": "06:33:39"
   },
   {
    "key": "01bc91bf-acf3-46ff-a23d-f394c572d6341|1400|🎄영등숲🎄",
@@ -402,7 +445,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "18:08:10"
+   "seen_at": "06:33:55"
   },
   {
    "key": "6430982c-d6d5-11ee-b236-0aeffe46d1c51|1500|옾더월 벙🥴🤍🖤",
@@ -419,7 +462,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "18:07:58"
+   "seen_at": "06:33:43"
   },
   {
    "key": "9fb6ab5c-0496-11ec-8d33-0a26f71b196f1|1500|연남 더클라임! 신입/초보모임!",
@@ -436,7 +479,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "18:07:27"
+   "seen_at": "06:33:14"
   }
  ]
 }
