@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-09",
-  "collected_at": "2026-12-03T09:56+09:00",
+  "collected_at": "2026-12-03T17:56+09:00",
   "crews": 134,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 5,
-   "events_at_gyms": 4,
-   "gyms": 4,
-   "joined_total": 15
+   "events_total": 6,
+   "events_at_gyms": 5,
+   "gyms": 5,
+   "joined_total": 17
   }
  },
  "gyms": [
@@ -28,7 +28,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 5,
+    "joined": 6,
     "joined_unknown": 0
    },
    "crews": [
@@ -36,7 +36,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 5
+    "joined": 6
    },
    "mix": false
   },
@@ -54,7 +54,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 5,
+    "joined": 6,
     "joined_unknown": 0
    },
    "crews": [
@@ -62,7 +62,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 5
+    "joined": 6
    },
    "mix": false
   },
@@ -117,6 +117,32 @@
     "joined": 2
    },
    "mix": false
+  },
+  {
+   "gym_id": "SEL-105",
+   "name": "더클라임 성수점",
+   "sido": "서울",
+   "sigungu": "성동구",
+   "lat": 37.546768,
+   "lng": 127.06528,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "오르렁 클라이밍  🐯"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 0
+   },
+   "mix": false
   }
  ],
  "events": [
@@ -135,7 +161,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:29"
+   "seen_at": "17:56:29"
   },
   {
    "key": "6ac31632-b806-11ec-86d8-0ac3336fc2b91|1830|올공 잠수풀 자율연습 (no부이)",
@@ -152,7 +178,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:01"
+   "seen_at": "17:56:01"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|더클 신림",
@@ -164,12 +190,12 @@
    "slot": "eve",
    "title": "더클 신림",
    "place_raw": "더클 신림",
-   "joined": 5,
+   "joined": 6,
    "capacity": 10,
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "09:56:21"
+   "seen_at": "17:56:21"
   },
   {
    "key": "4bcfa574-84a1-11ee-815b-0aa1fd4220a11|1900|정모",
@@ -181,12 +207,12 @@
    "slot": "eve",
    "title": "정모",
    "place_raw": "클라임어스 모란",
-   "joined": 5,
+   "joined": 6,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-065",
    "gym_name": "클라임 어스 모란점",
-   "seen_at": "09:56:36"
+   "seen_at": "17:56:37"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1900|을지로담장 바바이클(퇴근클)",
@@ -203,7 +229,24 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "09:56:38"
+   "seen_at": "17:56:39"
+  },
+  {
+   "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|더클성수",
+   "date": 20261209,
+   "crew_id": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1",
+   "crew": "오르렁 클라이밍  🐯",
+   "crew_url": "https://www.somoim.co.kr/9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "더클성수",
+   "place_raw": "더클라임 성수",
+   "joined": 0,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-105",
+   "gym_name": "더클라임 성수점",
+   "seen_at": "17:56:08"
   }
  ]
 }
