@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-09",
-  "collected_at": "2026-12-04T10:32+09:00",
+  "collected_at": "2026-12-04T17:56+09:00",
   "crews": 135,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 7,
-   "events_at_gyms": 5,
-   "gyms": 5,
-   "joined_total": 18
+   "events_total": 8,
+   "events_at_gyms": 6,
+   "gyms": 6,
+   "joined_total": 20
   }
  },
  "gyms": [
@@ -28,7 +28,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 7,
+    "joined": 8,
     "joined_unknown": 0
    },
    "crews": [
@@ -36,7 +36,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 7
+    "joined": 8
    },
    "mix": false
   },
@@ -93,12 +93,12 @@
    "mix": false
   },
   {
-   "gym_id": "SEL-021",
-   "name": "온플릭클라이밍 천호점",
+   "gym_id": "SEL-140",
+   "name": "서울숲클라이밍 종로점",
    "sido": "서울",
-   "sigungu": "강동구",
-   "lat": 37.540805,
-   "lng": 127.124557,
+   "sigungu": "종로구",
+   "lat": 37.569705,
+   "lng": 126.990024,
    "day": {
     "events": 1,
     "joined": 2,
@@ -110,11 +110,37 @@
     "joined_unknown": 0
    },
    "crews": [
-    "Marmot 클라이밍⛰️"
+    "다이노 클라이밍 크루"
    ],
    "total": {
     "events": 1,
     "joined": 2
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-125",
+   "name": "더클라임 문래점",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "lat": 37.520567,
+   "lng": 126.895005,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "클라임하이!! 클라이밍 모임!"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
    },
    "mix": false
   },
@@ -161,24 +187,24 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "어웨이크(대전)",
-   "seen_at": "10:32:23"
+   "seen_at": "17:56:14"
   },
   {
-   "key": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481|1400|천플릭 낮클 수요일",
+   "key": "c1fb15d2-2e84-11ec-b271-0acbb058eab51|1600|🌲종숲🌲",
    "date": 20261209,
-   "crew_id": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481",
-   "crew": "Marmot 클라이밍⛰️",
-   "crew_url": "https://www.somoim.co.kr/45643ad0-e1e5-4268-9bc7-7bb9bf055d481",
-   "time": "14:00",
+   "crew_id": "c1fb15d2-2e84-11ec-b271-0acbb058eab51",
+   "crew": "다이노 클라이밍 크루",
+   "crew_url": "https://www.somoim.co.kr/c1fb15d2-2e84-11ec-b271-0acbb058eab51",
+   "time": "16:00",
    "slot": "day",
-   "title": "천플릭 낮클 수요일",
-   "place_raw": "온플릭클라이밍 천호",
+   "title": "🌲종숲🌲",
+   "place_raw": "서울숲클라이밍 종로점",
    "joined": 2,
    "capacity": 20,
    "place_type": "암장",
-   "gym_id": "SEL-021",
-   "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "10:32:37"
+   "gym_id": "SEL-140",
+   "gym_name": "서울숲클라이밍 종로점",
+   "seen_at": "17:56:17"
   },
   {
    "key": "6ac31632-b806-11ec-86d8-0ac3336fc2b91|1830|올공 잠수풀 자율연습 (no부이)",
@@ -195,7 +221,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "10:32:11"
+   "seen_at": "17:56:00"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|더클 신림",
@@ -207,12 +233,12 @@
    "slot": "eve",
    "title": "더클 신림",
    "place_raw": "더클 신림",
-   "joined": 7,
+   "joined": 8,
    "capacity": 10,
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "10:32:28"
+   "seen_at": "17:56:19"
   },
   {
    "key": "4bcfa574-84a1-11ee-815b-0aa1fd4220a11|1900|정모",
@@ -229,7 +255,7 @@
    "place_type": "암장",
    "gym_id": "GGI-065",
    "gym_name": "클라임 어스 모란점",
-   "seen_at": "10:32:43"
+   "seen_at": "17:56:33"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1900|을지로담장 바바이클(퇴근클)",
@@ -246,7 +272,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "10:32:46"
+   "seen_at": "17:56:36"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|더클성수",
@@ -263,7 +289,24 @@
    "place_type": "암장",
    "gym_id": "SEL-105",
    "gym_name": "더클라임 성수점",
-   "seen_at": "10:32:18"
+   "seen_at": "17:56:09"
+  },
+  {
+   "key": "9fb6ab5c-0496-11ec-8d33-0a26f71b196f1|1920|문래 더클라임! 신입/초보모임!",
+   "date": 20261209,
+   "crew_id": "9fb6ab5c-0496-11ec-8d33-0a26f71b196f1",
+   "crew": "클라임하이!! 클라이밍 모임!",
+   "crew_url": "https://www.somoim.co.kr/9fb6ab5c-0496-11ec-8d33-0a26f71b196f1",
+   "time": "19:20",
+   "slot": "eve",
+   "title": "문래 더클라임! 신입/초보모임!",
+   "place_raw": "문래 더클라임!",
+   "joined": 1,
+   "capacity": 1,
+   "place_type": "암장",
+   "gym_id": "SEL-125",
+   "gym_name": "더클라임 문래점",
+   "seen_at": "17:56:01"
   }
  ]
 }
