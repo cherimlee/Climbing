@@ -1,13 +1,13 @@
 {
  "meta": {
   "date": "2026-12-09",
-  "collected_at": "2026-12-03T19:40+09:00",
-  "crews": 134,
+  "collected_at": "2026-12-04T09:56+09:00",
+  "crews": 135,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 6,
+   "events_total": 7,
    "events_at_gyms": 5,
    "gyms": 5,
    "joined_total": 18
@@ -147,6 +147,23 @@
  ],
  "events": [
   {
+   "key": "e267ecc4-6b3d-4dec-843b-2ea523b087961|1000|어웨이크 원정",
+   "date": 20261209,
+   "crew_id": "e267ecc4-6b3d-4dec-843b-2ea523b087961",
+   "crew": "(🎉신규)라이트 클라이밍 크루🧗",
+   "crew_url": "https://www.somoim.co.kr/e267ecc4-6b3d-4dec-843b-2ea523b087961",
+   "time": "10:00",
+   "slot": "day",
+   "title": "어웨이크 원정",
+   "place_raw": "대전 어웨이크",
+   "joined": 6,
+   "capacity": 6,
+   "place_type": "목록외암장",
+   "gym_id": null,
+   "gym_name": "어웨이크(대전)",
+   "seen_at": "09:56:14"
+  },
+  {
    "key": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481|1400|천플릭 낮클 수요일",
    "date": 20261209,
    "crew_id": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481",
@@ -161,7 +178,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "19:41:15"
+   "seen_at": "09:56:28"
   },
   {
    "key": "6ac31632-b806-11ec-86d8-0ac3336fc2b91|1830|올공 잠수풀 자율연습 (no부이)",
@@ -178,7 +195,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "19:40:50"
+   "seen_at": "09:56:01"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|더클 신림",
@@ -195,7 +212,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "19:41:08"
+   "seen_at": "09:56:20"
   },
   {
    "key": "4bcfa574-84a1-11ee-815b-0aa1fd4220a11|1900|정모",
@@ -212,7 +229,7 @@
    "place_type": "암장",
    "gym_id": "GGI-065",
    "gym_name": "클라임 어스 모란점",
-   "seen_at": "19:41:21"
+   "seen_at": "09:56:34"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1900|을지로담장 바바이클(퇴근클)",
@@ -229,7 +246,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "19:41:24"
+   "seen_at": "09:56:37"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|더클성수",
@@ -246,7 +263,7 @@
    "place_type": "암장",
    "gym_id": "SEL-105",
    "gym_name": "더클라임 성수점",
-   "seen_at": "19:40:57"
+   "seen_at": "09:56:08"
   }
  ]
 }
