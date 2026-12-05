@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-11",
-  "collected_at": "2026-12-05T09:56+09:00",
+  "collected_at": "2026-12-05T17:56+09:00",
   "crews": 135,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 4,
-   "events_at_gyms": 4,
-   "gyms": 4,
-   "joined_total": 17
+   "events_total": 5,
+   "events_at_gyms": 5,
+   "gyms": 5,
+   "joined_total": 18
   }
  },
  "gyms": [
@@ -117,6 +117,32 @@
     "joined": 2
    },
    "mix": false
+  },
+  {
+   "gym_id": "GGI-033",
+   "name": "스파이시 클라이밍",
+   "sido": "경기",
+   "sigungu": "군포시",
+   "lat": 37.374181,
+   "lng": 126.944906,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "Canary클라이밍크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
   }
  ],
  "events": [
@@ -135,7 +161,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "09:56:29"
+   "seen_at": "17:56:30"
   },
   {
    "key": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1|1800|투이얼즈 금욜 하루 클밍친구 해드림👥",
@@ -152,7 +178,24 @@
    "place_type": "암장",
    "gym_id": "SEL-040",
    "gym_name": "투이얼즈클라임하우스",
-   "seen_at": "09:56:34"
+   "seen_at": "17:56:35"
+  },
+  {
+   "key": "4bdc7a00-669d-11ee-bad6-0a9b880726bf1|1800|스파이시 정모🔥",
+   "date": 20261211,
+   "crew_id": "4bdc7a00-669d-11ee-bad6-0a9b880726bf1",
+   "crew": "Canary클라이밍크루",
+   "crew_url": "https://www.somoim.co.kr/4bdc7a00-669d-11ee-bad6-0a9b880726bf1",
+   "time": "18:00",
+   "slot": "eve",
+   "title": "스파이시 정모🔥",
+   "place_raw": "금정 스파이시",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "GGI-033",
+   "gym_name": "스파이시 클라이밍",
+   "seen_at": "17:56:07"
   },
   {
    "key": "74009654-c8be-11ef-b138-0a9849a989e51|1900|12월 2째주 정모 - 락트리",
@@ -169,7 +212,7 @@
    "place_type": "암장",
    "gym_id": "GGI-057",
    "gym_name": "락트리클라이밍 분당",
-   "seen_at": "09:56:15"
+   "seen_at": "17:56:15"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|클라임어스 모란",
@@ -186,7 +229,7 @@
    "place_type": "암장",
    "gym_id": "GGI-065",
    "gym_name": "클라임 어스 모란점",
-   "seen_at": "09:56:20"
+   "seen_at": "17:56:20"
   }
  ]
 }
