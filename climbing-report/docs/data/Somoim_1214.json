@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-14",
-  "collected_at": "2026-12-08T20:09+09:00",
+  "collected_at": "2026-12-08T20:21+09:00",
   "crews": 135,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -57,7 +57,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "20:09:59"
+   "seen_at": "20:22:08"
   }
  ]
 }
