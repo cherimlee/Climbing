@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-14",
-  "collected_at": "2026-12-08T20:21+09:00",
+  "collected_at": "2026-12-09T05:39+09:00",
   "crews": 135,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 1,
-   "events_at_gyms": 1,
-   "gyms": 1,
-   "joined_total": 8
+   "events_total": 2,
+   "events_at_gyms": 2,
+   "gyms": 2,
+   "joined_total": 9
   }
  },
  "gyms": [
@@ -39,9 +39,52 @@
     "joined": 8
    },
    "mix": false
+  },
+  {
+   "gym_id": "SEL-003",
+   "name": "더클라임 강남점",
+   "sido": "서울",
+   "sigungu": "강남구",
+   "lat": 37.497589,
+   "lng": 127.031992,
+   "day": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "고래 클라이밍 크루 🐳"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
   }
  ],
  "events": [
+  {
+   "key": "f3f97dd0-4896-11ed-bc88-0a66ca2177e31|1300|더클강남 낮클",
+   "date": 20261214,
+   "crew_id": "f3f97dd0-4896-11ed-bc88-0a66ca2177e31",
+   "crew": "고래 클라이밍 크루 🐳",
+   "crew_url": "https://www.somoim.co.kr/f3f97dd0-4896-11ed-bc88-0a66ca2177e31",
+   "time": "13:00",
+   "slot": "day",
+   "title": "더클강남 낮클",
+   "place_raw": "더클라임 강남점",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-003",
+   "gym_name": "더클라임 강남점",
+   "seen_at": "05:39:44"
+  },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일 정기모임 을지로 담장클라이밍",
    "date": 20261214,
@@ -57,7 +100,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "20:22:08"
+   "seen_at": "05:39:49"
   }
  ]
 }
