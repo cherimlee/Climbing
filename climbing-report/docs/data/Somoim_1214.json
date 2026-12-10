@@ -1,13 +1,13 @@
 {
  "meta": {
   "date": "2026-12-14",
-  "collected_at": "2026-12-10T17:56+09:00",
+  "collected_at": "2026-12-10T23:46+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 4,
+   "events_total": 5,
    "events_at_gyms": 4,
    "gyms": 4,
    "joined_total": 11
@@ -135,7 +135,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "17:56:04"
+   "seen_at": "23:46:35"
   },
   {
    "key": "d308c3e1-76a4-46ba-a951-d1415d4cdbf61|1700|구숲",
@@ -152,7 +152,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "17:56:39"
+   "seen_at": "23:47:05"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|설숲 종로 퇴근클",
@@ -169,7 +169,7 @@
    "place_type": "암장",
    "gym_id": "SEL-140",
    "gym_name": "서울숲클라이밍 종로점",
-   "seen_at": "17:56:28"
+   "seen_at": "23:46:54"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일 정기모임 을지로 담장클라이밍",
@@ -186,7 +186,24 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "17:56:09"
+   "seen_at": "23:46:39"
+  },
+  {
+   "key": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1|1900|월요일 운동😎",
+   "date": 20261214,
+   "crew_id": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
+   "crew": "Route Finder",
+   "crew_url": "https://www.somoim.co.kr/b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "월요일 운동😎",
+   "place_raw": "캐치",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "미상",
+   "gym_id": null,
+   "gym_name": null,
+   "seen_at": "23:47:08"
   }
  ]
 }
