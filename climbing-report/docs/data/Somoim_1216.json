@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-16",
-  "collected_at": "2026-12-12T00:38+09:00",
+  "collected_at": "2026-12-12T00:53+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 12,
-   "events_at_gyms": 10,
-   "gyms": 9,
-   "joined_total": 25
+   "events_total": 13,
+   "events_at_gyms": 11,
+   "gyms": 10,
+   "joined_total": 26
   }
  },
  "gyms": [
@@ -198,6 +198,32 @@
    "mix": false
   },
   {
+   "gym_id": "SEL-146",
+   "name": "손상원 클라이밍짐 을지로점",
+   "sido": "서울",
+   "sigungu": "중구",
+   "lat": 37.568377,
+   "lng": 126.982327,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🐈‍⬛크로캣(CROQUET) 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
+  },
+  {
    "gym_id": "SEL-147",
    "name": "을지로 담장 클라이밍",
    "sido": "서울",
@@ -266,7 +292,7 @@
    "place_type": "암장",
    "gym_id": "SEL-127",
    "gym_name": "서울볼더스 선유",
-   "seen_at": "00:38:50"
+   "seen_at": "00:53:55"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1500|더클 논현 (낮클)",
@@ -283,7 +309,7 @@
    "place_type": "암장",
    "gym_id": "SEL-097",
    "gym_name": "더클라임 논현점",
-   "seen_at": "00:38:31"
+   "seen_at": "00:53:38"
   },
   {
    "key": "69a1d498-eebd-4bd0-a88a-8ea33ede5c481|1700|가양 어거스트",
@@ -300,7 +326,24 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:38:46"
+   "seen_at": "00:53:51"
+  },
+  {
+   "key": "617d3002-90c5-4c27-b939-d12ac42b096b1|1700|다이나믹 하러 갈사람 손!상원",
+   "date": 20261216,
+   "crew_id": "617d3002-90c5-4c27-b939-d12ac42b096b1",
+   "crew": "🐈‍⬛크로캣(CROQUET) 크루",
+   "crew_url": "https://www.somoim.co.kr/617d3002-90c5-4c27-b939-d12ac42b096b1",
+   "time": "17:00",
+   "slot": "eve",
+   "title": "다이나믹 하러 갈사람 손!상원",
+   "place_raw": "을지로 손상원",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-146",
+   "gym_name": "손상원 클라이밍짐 을지로점",
+   "seen_at": "00:53:47"
   },
   {
    "key": "6430982c-d6d5-11ee-b236-0aeffe46d1c51|1800|수요일 강남 벙❤️‍🔥",
@@ -317,7 +360,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "00:38:38"
+   "seen_at": "00:53:45"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1800|평일 푸파클 볶음면 맛집",
@@ -334,7 +377,7 @@
    "place_type": "암장",
    "gym_id": "SEL-040",
    "gym_name": "투이얼즈클라임하우스",
-   "seen_at": "00:38:44"
+   "seen_at": "00:53:50"
   },
   {
    "key": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481|1800|수요일 가면 행클 온플릭",
@@ -351,7 +394,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "00:38:35"
+   "seen_at": "00:53:43"
   },
   {
    "key": "d43c64ba-097c-11ee-9787-0a22884291a11|1900|벙) 담장 을지로",
@@ -368,7 +411,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "00:38:16"
+   "seen_at": "00:53:26"
   },
   {
    "key": "635940d4-33a5-11ef-8546-0a89b92bc1151|1900|스파이시클라이밍",
@@ -385,7 +428,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "00:38:29"
+   "seen_at": "00:53:37"
   },
   {
    "key": "4bcfa574-84a1-11ee-815b-0aa1fd4220a11|1900|정모",
@@ -402,7 +445,7 @@
    "place_type": "암장",
    "gym_id": "GGI-065",
    "gym_name": "클라임 어스 모란점",
-   "seen_at": "00:38:41"
+   "seen_at": "00:53:47"
   },
   {
    "key": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1|1900|수요일 운동🥸",
@@ -419,7 +462,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:38:47"
+   "seen_at": "00:53:53"
   },
   {
    "key": "5c682801-1f1d-4579-85ad-90abd45313271|1900|12/16 (수) 더클 마곡",
@@ -436,7 +479,7 @@
    "place_type": "암장",
    "gym_id": "SEL-036",
    "gym_name": "더클라임 마곡점",
-   "seen_at": "00:38:12"
+   "seen_at": "00:53:22"
   },
   {
    "key": "96c52982-522e-11ee-8be7-0a24a87ab69d1|1900|수요일 정모",
@@ -453,7 +496,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "00:38:27"
+   "seen_at": "00:53:35"
   }
  ]
 }

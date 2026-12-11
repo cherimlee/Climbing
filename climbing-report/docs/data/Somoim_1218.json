@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-18",
-  "collected_at": "2026-12-12T00:38+09:00",
+  "collected_at": "2026-12-12T00:53+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -57,7 +57,7 @@
    "place_type": "암장",
    "gym_id": "SEL-123",
    "gym_name": "서울볼더스 목동",
-   "seen_at": "00:38:12"
+   "seen_at": "00:53:22"
   },
   {
    "key": "7b39594a-c105-11ee-80a5-0a3cf65de8e51|1900|우당탕 연말 정모",
@@ -74,7 +74,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:38:05"
+   "seen_at": "00:53:17"
   }
  ]
 }
