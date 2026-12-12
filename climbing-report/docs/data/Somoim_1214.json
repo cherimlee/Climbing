@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-14",
-  "collected_at": "2026-12-12T00:53+09:00",
+  "collected_at": "2026-12-12T09:56+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 8,
    "events_at_gyms": 7,
    "gyms": 7,
-   "joined_total": 11
+   "joined_total": 22
   }
  },
  "gyms": [
@@ -37,6 +37,58 @@
    "total": {
     "events": 1,
     "joined": 6
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "GGI-087",
+   "name": "피크닉클라이밍",
+   "sido": "경기",
+   "sigungu": "수원시 팔달구",
+   "lat": 37.261016,
+   "lng": 127.032444,
+   "day": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "오버셋(overset) 클라이밍"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-094",
+   "name": "신촌담장",
+   "sido": "서울",
+   "sigungu": "서대문구",
+   "lat": 37.557559,
+   "lng": 126.943174,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "하울 클라이밍 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
    },
    "mix": false
   },
@@ -119,58 +171,6 @@
    "mix": false
   },
   {
-   "gym_id": "GGI-087",
-   "name": "피크닉클라이밍",
-   "sido": "경기",
-   "sigungu": "수원시 팔달구",
-   "lat": 37.261016,
-   "lng": 127.032444,
-   "day": {
-    "events": 1,
-    "joined": 0,
-    "joined_unknown": 1
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "오버셋(overset) 클라이밍"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 0
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "SEL-094",
-   "name": "신촌담장",
-   "sido": "서울",
-   "sigungu": "서대문구",
-   "lat": 37.557559,
-   "lng": 126.943174,
-   "day": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 1,
-    "joined": 0,
-    "joined_unknown": 1
-   },
-   "crews": [
-    "하울 클라이밍 크루"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 0
-   },
-   "mix": false
-  },
-  {
    "gym_id": "SEL-021",
    "name": "온플릭클라이밍 천호점",
    "sido": "서울",
@@ -184,15 +184,15 @@
    },
    "eve": {
     "events": 1,
-    "joined": 0,
-    "joined_unknown": 1
+    "joined": 1,
+    "joined_unknown": 0
    },
    "crews": [
     "홀드온 클라이밍(Hold On)"
    ],
    "total": {
     "events": 1,
-    "joined": 0
+    "joined": 1
    },
    "mix": false
   }
@@ -213,7 +213,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "00:53:20"
+   "seen_at": "09:56:03"
   },
   {
    "key": "9f93151e-5e78-11ee-8589-0a6f076839211|1400|월욜벙_피크닉 클라이밍",
@@ -225,12 +225,12 @@
    "slot": "day",
    "title": "월욜벙_피크닉 클라이밍",
    "place_raw": "피크닉 클라이밍 수원",
-   "joined": null,
+   "joined": 5,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-087",
    "gym_name": "피크닉클라이밍",
-   "seen_at": "00:53:30"
+   "seen_at": "09:56:14"
   },
   {
    "key": "d308c3e1-76a4-46ba-a951-d1415d4cdbf61|1700|구숲",
@@ -247,7 +247,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "00:53:49"
+   "seen_at": "09:56:34"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|설숲 종로 퇴근클",
@@ -264,7 +264,7 @@
    "place_type": "암장",
    "gym_id": "SEL-140",
    "gym_name": "서울숲클라이밍 종로점",
-   "seen_at": "00:53:39"
+   "seen_at": "09:56:24"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일 정기모임 을지로 담장클라이밍",
@@ -281,7 +281,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "00:53:23"
+   "seen_at": "09:56:07"
   },
   {
    "key": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1|1900|월요일 운동😎",
@@ -298,7 +298,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:53:53"
+   "seen_at": "09:56:37"
   },
   {
    "key": "3e47149c-c1bc-11ef-b87a-0a27af5e1a9f1|1900|기초강습반 : 다이나믹",
@@ -310,12 +310,12 @@
    "slot": "eve",
    "title": "기초강습반 : 다이나믹",
    "place_raw": "신촌 담장",
-   "joined": null,
+   "joined": 5,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-094",
    "gym_name": "신촌담장",
-   "seen_at": "00:53:20"
+   "seen_at": "09:56:03"
   },
   {
    "key": "8286e672-7df4-40b2-a04b-c64ac815d5421|1900|천플릭",
@@ -327,12 +327,12 @@
    "slot": "eve",
    "title": "천플릭",
    "place_raw": "천호 온플릭",
-   "joined": null,
+   "joined": 1,
    "capacity": 10,
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "00:53:49"
+   "seen_at": "09:56:33"
   }
  ]
 }
