@@ -3,7 +3,7 @@
   "crew_id": "9fb6ab5c-0496-11ec-8d33-0a26f71b196f1",
   "name": "클라임하이!! 클라이밍 모임!",
   "url": "https://www.somoim.co.kr/9fb6ab5c-0496-11ec-8d33-0a26f71b196f1",
-  "members": 242,
+  "members": 244,
   "sido": "서울",
   "sigungu": "마포구"
  },
@@ -19,7 +19,7 @@
   "crew_id": "f0961ac3-0f4b-40c7-b329-141c38b16cf41",
   "name": "ORR 클라이밍 크루",
   "url": "https://www.somoim.co.kr/f0961ac3-0f4b-40c7-b329-141c38b16cf41",
-  "members": 130,
+  "members": 132,
   "sido": "서울",
   "sigungu": "성동구"
  },
@@ -27,7 +27,7 @@
   "crew_id": "7b39594a-c105-11ee-80a5-0a3cf65de8e51",
   "name": "우당탕 클라이밍 크루🔥",
   "url": "https://www.somoim.co.kr/7b39594a-c105-11ee-80a5-0a3cf65de8e51",
-  "members": 115,
+  "members": 117,
   "sido": "서울",
   "sigungu": "종로구"
  },
@@ -35,7 +35,7 @@
   "crew_id": "25204944-2b8c-4226-b509-39997d4601101",
   "name": "🌱 MINT 클라이밍",
   "url": "https://www.somoim.co.kr/25204944-2b8c-4226-b509-39997d4601101",
-  "members": 109,
+  "members": 110,
   "sido": "서울",
   "sigungu": "강남구"
  },
@@ -72,6 +72,22 @@
   "sigungu": "마포구"
  },
  {
+  "crew_id": "3e47149c-c1bc-11ef-b87a-0a27af5e1a9f1",
+  "name": "하울 클라이밍 크루",
+  "url": "https://www.somoim.co.kr/3e47149c-c1bc-11ef-b87a-0a27af5e1a9f1",
+  "members": 85,
+  "sido": "서울",
+  "sigungu": "종로구"
+ },
+ {
+  "crew_id": "6e19e03a-8943-11ee-9c66-0ac1857694111",
+  "name": "오를레이 클라이밍🔥2030친목🔥",
+  "url": "https://www.somoim.co.kr/6e19e03a-8943-11ee-9c66-0ac1857694111",
+  "members": 85,
+  "sido": "서울",
+  "sigungu": "강남구"
+ },
+ {
   "crew_id": "2a31550c-b67c-4dde-b6db-a6ed968117ef1",
   "name": "올데이 클라이밍 🧗",
   "url": "https://www.somoim.co.kr/2a31550c-b67c-4dde-b6db-a6ed968117ef1",
@@ -88,22 +104,6 @@
   "sigungu": "성남시"
  },
  {
-  "crew_id": "3e47149c-c1bc-11ef-b87a-0a27af5e1a9f1",
-  "name": "하울 클라이밍 크루",
-  "url": "https://www.somoim.co.kr/3e47149c-c1bc-11ef-b87a-0a27af5e1a9f1",
-  "members": 84,
-  "sido": "서울",
-  "sigungu": "종로구"
- },
- {
-  "crew_id": "6e19e03a-8943-11ee-9c66-0ac1857694111",
-  "name": "오를레이 클라이밍🔥2030친목🔥",
-  "url": "https://www.somoim.co.kr/6e19e03a-8943-11ee-9c66-0ac1857694111",
-  "members": 83,
-  "sido": "서울",
-  "sigungu": "강남구"
- },
- {
   "crew_id": "a30748a4-3f5f-4cea-9fcd-5c99c17f84dc1",
   "name": "클라이밍 크루 \"OVERTAKE\"",
   "url": "https://www.somoim.co.kr/a30748a4-3f5f-4cea-9fcd-5c99c17f84dc1",
@@ -115,7 +115,7 @@
   "crew_id": "8cc91a64-a0bc-11ea-8231-0af22038b75a1",
   "name": "Since 2020 노텐션 클라이밍",
   "url": "https://www.somoim.co.kr/8cc91a64-a0bc-11ea-8231-0af22038b75a1",
-  "members": 74,
+  "members": 75,
   "sido": "서울",
   "sigungu": "강남구"
  },
@@ -123,7 +123,7 @@
   "crew_id": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351",
   "name": "🐱아냥 클라이밍 크루",
   "url": "https://www.somoim.co.kr/79bc86e2-0061-11ee-bf0f-0a6f0f3b09351",
-  "members": 72,
+  "members": 71,
   "sido": "경기",
   "sigungu": "안양시"
  },
@@ -139,7 +139,7 @@
   "crew_id": "4bdc7a00-669d-11ee-bad6-0a9b880726bf1",
   "name": "Canary클라이밍크루",
   "url": "https://www.somoim.co.kr/4bdc7a00-669d-11ee-bad6-0a9b880726bf1",
-  "members": 67,
+  "members": 66,
   "sido": "경기",
   "sigungu": "안양시"
  },
@@ -147,7 +147,7 @@
   "crew_id": "5c682801-1f1d-4579-85ad-90abd45313271",
   "name": "검정 클라이밍 크루",
   "url": "https://www.somoim.co.kr/5c682801-1f1d-4579-85ad-90abd45313271",
-  "members": 66,
+  "members": 65,
   "sido": "서울",
   "sigungu": "영등포구"
  },
@@ -275,7 +275,7 @@
   "crew_id": "11ab186a-1c1d-11ef-83fa-0a75e2a94a6f1",
   "name": "다이노덕 클라이밍 크루🐣",
   "url": "https://www.somoim.co.kr/11ab186a-1c1d-11ef-83fa-0a75e2a94a6f1",
-  "members": 53,
+  "members": 52,
   "sido": "경기",
   "sigungu": "수원시"
  },
@@ -328,18 +328,10 @@
   "sigungu": "강남구"
  },
  {
-  "crew_id": "e2dd285c-af29-11ef-948c-0a05213f71fb1",
-  "name": "클라이밍 크루 ✊쥐락펴락 ✋🧗",
-  "url": "https://www.somoim.co.kr/e2dd285c-af29-11ef-948c-0a05213f71fb1",
-  "members": 48,
-  "sido": "서울",
-  "sigungu": "강남구"
- },
- {
   "crew_id": "c1fb15d2-2e84-11ec-b271-0acbb058eab51",
   "name": "다이노 클라이밍 크루",
   "url": "https://www.somoim.co.kr/c1fb15d2-2e84-11ec-b271-0acbb058eab51",
-  "members": 48,
+  "members": 49,
   "sido": "서울",
   "sigungu": "서초구"
  },
@@ -347,9 +339,17 @@
   "crew_id": "9f93151e-5e78-11ee-8589-0a6f076839211",
   "name": "오버셋(overset) 클라이밍",
   "url": "https://www.somoim.co.kr/9f93151e-5e78-11ee-8589-0a6f076839211",
-  "members": 48,
+  "members": 49,
   "sido": "경기",
   "sigungu": "부천시"
+ },
+ {
+  "crew_id": "e2dd285c-af29-11ef-948c-0a05213f71fb1",
+  "name": "클라이밍 크루 ✊쥐락펴락 ✋🧗",
+  "url": "https://www.somoim.co.kr/e2dd285c-af29-11ef-948c-0a05213f71fb1",
+  "members": 48,
+  "sido": "서울",
+  "sigungu": "강남구"
  },
  {
   "crew_id": "74009654-c8be-11ef-b138-0a9849a989e51",
@@ -395,20 +395,20 @@
   "sigungu": "마포구"
  },
  {
+  "crew_id": "4efb893e-ef0b-11ec-bc5f-0a4a5b28fe051",
+  "name": "클라이밍 하우스",
+  "url": "https://www.somoim.co.kr/4efb893e-ef0b-11ec-bc5f-0a4a5b28fe051",
+  "members": 45,
+  "sido": "서울",
+  "sigungu": "강남구"
+ },
+ {
   "crew_id": "03023df0-d29e-4c82-9984-5bf229444de41",
   "name": "클라이밍 REDLINE",
   "url": "https://www.somoim.co.kr/03023df0-d29e-4c82-9984-5bf229444de41",
   "members": 44,
   "sido": "경기",
   "sigungu": "안양시"
- },
- {
-  "crew_id": "4efb893e-ef0b-11ec-bc5f-0a4a5b28fe051",
-  "name": "클라이밍 하우스",
-  "url": "https://www.somoim.co.kr/4efb893e-ef0b-11ec-bc5f-0a4a5b28fe051",
-  "members": 44,
-  "sido": "서울",
-  "sigungu": "강남구"
  },
  {
   "crew_id": "5dbe47a4-b2ae-11ef-b4dd-0a0ae1e02fa91",
@@ -431,7 +431,7 @@
   "crew_id": "e267ecc4-6b3d-4dec-843b-2ea523b087961",
   "name": "(🎉신규)라이트 클라이밍 크루🧗",
   "url": "https://www.somoim.co.kr/e267ecc4-6b3d-4dec-843b-2ea523b087961",
-  "members": 43,
+  "members": 44,
   "sido": "서울",
   "sigungu": "강남구",
   "found": "2026-10-21"
@@ -446,14 +446,6 @@
   "found": "2026-10-21"
  },
  {
-  "crew_id": "26219d50-6fc6-4549-8c87-29680d0af1261",
-  "name": "🌊락플로우 클라이밍🪨",
-  "url": "https://www.somoim.co.kr/26219d50-6fc6-4549-8c87-29680d0af1261",
-  "members": 43,
-  "sido": "서울",
-  "sigungu": "강남구"
- },
- {
   "crew_id": "0ecddca1-18ca-48b8-8570-4af0281dbdfe1",
   "name": "클라이밍❣️뛰뛰 크루❣️",
   "url": "https://www.somoim.co.kr/0ecddca1-18ca-48b8-8570-4af0281dbdfe1",
@@ -462,21 +454,29 @@
   "sigungu": "강남구"
  },
  {
-  "crew_id": "f6398448-84b0-11ef-b45b-0a41bfc2c9c51",
-  "name": "클라이밍 크루 오르빗 (Orbit)",
-  "url": "https://www.somoim.co.kr/f6398448-84b0-11ef-b45b-0a41bfc2c9c51",
-  "members": 42,
-  "sido": "서울",
-  "sigungu": "종로구",
-  "found": "2026-10-24"
- },
- {
   "crew_id": "c7bf97c2-f8a8-4485-bd47-b3814763c1781",
   "name": "무제(舞制) 클라이밍 크루",
   "url": "https://www.somoim.co.kr/c7bf97c2-f8a8-4485-bd47-b3814763c1781",
-  "members": 42,
+  "members": 43,
   "sido": "서울",
   "sigungu": "강서구"
+ },
+ {
+  "crew_id": "26219d50-6fc6-4549-8c87-29680d0af1261",
+  "name": "🌊락플로우 클라이밍🪨",
+  "url": "https://www.somoim.co.kr/26219d50-6fc6-4549-8c87-29680d0af1261",
+  "members": 42,
+  "sido": "서울",
+  "sigungu": "강남구"
+ },
+ {
+  "crew_id": "f6398448-84b0-11ef-b45b-0a41bfc2c9c51",
+  "name": "클라이밍 크루 오르빗 (Orbit)",
+  "url": "https://www.somoim.co.kr/f6398448-84b0-11ef-b45b-0a41bfc2c9c51",
+  "members": 41,
+  "sido": "서울",
+  "sigungu": "종로구",
+  "found": "2026-10-24"
  },
  {
   "crew_id": "6b6a46d2-5c50-11ef-b672-0ac1fc6d3adb1",
@@ -503,20 +503,28 @@
   "sigungu": "강동구"
  },
  {
-  "crew_id": "93250cb8-cf0d-11ef-9ebb-0a11cf6b2d491",
-  "name": "꼼지락 클라이밍🤟",
-  "url": "https://www.somoim.co.kr/93250cb8-cf0d-11ef-9ebb-0a11cf6b2d491",
-  "members": 40,
-  "sido": "서울",
-  "sigungu": "구로구"
- },
- {
   "crew_id": "fa3cce34-045e-11ee-a1b3-0af90162e4ab1",
   "name": "비너스(VENUS) 클라이밍🔥",
   "url": "https://www.somoim.co.kr/fa3cce34-045e-11ee-a1b3-0af90162e4ab1",
   "members": 40,
   "sido": "서울",
   "sigungu": "마포구"
+ },
+ {
+  "crew_id": "d7471312-29f1-483f-ba28-39846fb49bb41",
+  "name": "🔥신규모집🔥르마 클라이밍 크루",
+  "url": "https://www.somoim.co.kr/d7471312-29f1-483f-ba28-39846fb49bb41",
+  "members": 40,
+  "sido": "서울",
+  "sigungu": "마포구"
+ },
+ {
+  "crew_id": "93250cb8-cf0d-11ef-9ebb-0a11cf6b2d491",
+  "name": "꼼지락 클라이밍🤟",
+  "url": "https://www.somoim.co.kr/93250cb8-cf0d-11ef-9ebb-0a11cf6b2d491",
+  "members": 39,
+  "sido": "서울",
+  "sigungu": "구로구"
  },
  {
   "crew_id": "8bb41720-fc82-11ee-9db1-0a50f190de831",
@@ -551,14 +559,6 @@
   "sigungu": "중구"
  },
  {
-  "crew_id": "d7471312-29f1-483f-ba28-39846fb49bb41",
-  "name": "🔥신규모집🔥르마 클라이밍 크루",
-  "url": "https://www.somoim.co.kr/d7471312-29f1-483f-ba28-39846fb49bb41",
-  "members": 38,
-  "sido": "서울",
-  "sigungu": "마포구"
- },
- {
   "crew_id": "0c0d0f0f-e6d8-4be8-987d-41ac38da6f0e1",
   "name": "SOLD OUT 클라이밍❤️‍🔥",
   "url": "https://www.somoim.co.kr/0c0d0f0f-e6d8-4be8-987d-41ac38da6f0e1",
@@ -587,7 +587,7 @@
   "crew_id": "77984be4-b973-11eb-bbce-0ad82640e4931",
   "name": "돌고래 클라이밍 크루🐬",
   "url": "https://www.somoim.co.kr/77984be4-b973-11eb-bbce-0ad82640e4931",
-  "members": 37,
+  "members": 36,
   "sido": "인천",
   "sigungu": "서구",
   "found": "2026-10-21"
@@ -615,14 +615,6 @@
   "members": 36,
   "sido": "서울",
   "sigungu": "강남구"
- },
- {
-  "crew_id": "10252385-bf83-48c3-b16a-b03dcc00e5851",
-  "name": "🐻‍❄️신생🐻‍❄️ 초크초크단",
-  "url": "https://www.somoim.co.kr/10252385-bf83-48c3-b16a-b03dcc00e5851",
-  "members": 35,
-  "sido": "서울",
-  "sigungu": "마포구"
  },
  {
   "crew_id": "8cdb8056-69e7-11eb-9d66-0aedd13079e41",
@@ -658,6 +650,14 @@
   "sigungu": "강남구"
  },
  {
+  "crew_id": "10252385-bf83-48c3-b16a-b03dcc00e5851",
+  "name": "🐻‍❄️신생🐻‍❄️ 초크초크단",
+  "url": "https://www.somoim.co.kr/10252385-bf83-48c3-b16a-b03dcc00e5851",
+  "members": 33,
+  "sido": "서울",
+  "sigungu": "마포구"
+ },
+ {
   "crew_id": "338f036f-bbbc-4da3-ac20-fc7fed9ae3911",
   "name": "JUMP 클라이밍 크루",
   "url": "https://www.somoim.co.kr/338f036f-bbbc-4da3-ac20-fc7fed9ae3911",
@@ -690,6 +690,15 @@
   "members": 32,
   "sido": "서울",
   "sigungu": "종로구",
+  "found": "2026-10-21"
+ },
+ {
+  "crew_id": "617d3002-90c5-4c27-b939-d12ac42b096b1",
+  "name": "🐈‍⬛크로캣(CROQUET) 크루",
+  "url": "https://www.somoim.co.kr/617d3002-90c5-4c27-b939-d12ac42b096b1",
+  "members": 32,
+  "sido": "서울",
+  "sigungu": "영등포구",
   "found": "2026-10-21"
  },
  {
@@ -797,18 +806,9 @@
   "crew_id": "68a2751e-1d9e-11ef-8ab7-0af1d1d9d55f1",
   "name": "FANXY CREW (입문자환영)",
   "url": "https://www.somoim.co.kr/68a2751e-1d9e-11ef-8ab7-0af1d1d9d55f1",
-  "members": 30,
-  "sido": "서울",
-  "sigungu": "강남구"
- },
- {
-  "crew_id": "617d3002-90c5-4c27-b939-d12ac42b096b1",
-  "name": "🐈‍⬛크로캣(CROQUET) 크루",
-  "url": "https://www.somoim.co.kr/617d3002-90c5-4c27-b939-d12ac42b096b1",
   "members": 29,
   "sido": "서울",
-  "sigungu": "영등포구",
-  "found": "2026-10-21"
+  "sigungu": "강남구"
  },
  {
   "crew_id": "4bcfa574-84a1-11ee-815b-0aa1fd4220a11",
@@ -831,7 +831,7 @@
   "crew_id": "3c164c92-98d0-496a-a81e-75b4afde2f441",
   "name": "락쿤 클라이밍 크루",
   "url": "https://www.somoim.co.kr/3c164c92-98d0-496a-a81e-75b4afde2f441",
-  "members": 27,
+  "members": 26,
   "sido": "서울",
   "sigungu": "종로구",
   "found": "2026-10-21"
@@ -864,6 +864,15 @@
   "found": "2026-10-21"
  },
  {
+  "crew_id": "71d78b63-28d8-4c08-8d4b-728be2ddde141",
+  "name": "해적 클라이밍 크루 🐧신생크루🐧",
+  "url": "https://www.somoim.co.kr/71d78b63-28d8-4c08-8d4b-728be2ddde141",
+  "members": 26,
+  "sido": "서울",
+  "sigungu": "마포구",
+  "found": "2026-10-21"
+ },
+ {
   "crew_id": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1",
   "name": "플래시⚡️크루 🧗🏃⛰️🎨",
   "url": "https://www.somoim.co.kr/964c7508-26ba-11ef-8d39-0a7ff4a8d46b1",
@@ -890,15 +899,6 @@
   "found": "2026-10-21"
  },
  {
-  "crew_id": "71d78b63-28d8-4c08-8d4b-728be2ddde141",
-  "name": "해적 클라이밍 크루 🐧신생크루🐧",
-  "url": "https://www.somoim.co.kr/71d78b63-28d8-4c08-8d4b-728be2ddde141",
-  "members": 25,
-  "sido": "서울",
-  "sigungu": "마포구",
-  "found": "2026-10-21"
- },
- {
   "crew_id": "36315628-b939-11ee-b384-0aa6cc3598051",
   "name": "[ 크루원 모집] KCTJ 클라이밍",
   "url": "https://www.somoim.co.kr/36315628-b939-11ee-b384-0aa6cc3598051",
@@ -906,6 +906,15 @@
   "sido": "서울",
   "sigungu": "송파구",
   "found": "2026-10-24"
+ },
+ {
+  "crew_id": "a5822eb1-893d-4180-87bf-985a1e9aa4b81",
+  "name": "소수정예 “시선” 클라이밍",
+  "url": "https://www.somoim.co.kr/a5822eb1-893d-4180-87bf-985a1e9aa4b81",
+  "members": 24,
+  "sido": "서울",
+  "sigungu": "관악구",
+  "found": "2026-10-21"
  },
  {
   "crew_id": "bb15ab6f-fa52-483d-86bd-c561b7bd7a871",
@@ -926,15 +935,6 @@
   "found": "2026-10-23"
  },
  {
-  "crew_id": "a5822eb1-893d-4180-87bf-985a1e9aa4b81",
-  "name": "소수정예 “시선” 클라이밍",
-  "url": "https://www.somoim.co.kr/a5822eb1-893d-4180-87bf-985a1e9aa4b81",
-  "members": 23,
-  "sido": "서울",
-  "sigungu": "관악구",
-  "found": "2026-10-21"
- },
- {
   "crew_id": "31c39d79-3e52-4578-8433-0de9f3797adc1",
   "name": "벽차오름 클라이밍 크루",
   "url": "https://www.somoim.co.kr/31c39d79-3e52-4578-8433-0de9f3797adc1",
@@ -953,6 +953,15 @@
   "found": "2026-10-21"
  },
  {
+  "crew_id": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
+  "name": "Route Finder",
+  "url": "https://www.somoim.co.kr/b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
+  "members": 22,
+  "sido": "경기",
+  "sigungu": "부천시",
+  "found": "2026-10-21"
+ },
+ {
   "crew_id": "c40f9518-0b90-42d9-a696-575e1b996cf21",
   "name": "배터리(betterwe)클라이밍 크루",
   "url": "https://www.somoim.co.kr/c40f9518-0b90-42d9-a696-575e1b996cf21",
@@ -962,19 +971,10 @@
   "found": "2026-10-26"
  },
  {
-  "crew_id": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
-  "name": "Route Finder",
-  "url": "https://www.somoim.co.kr/b3b82222-c2c6-4b27-86a4-64d50ea7534e1",
-  "members": 20,
-  "sido": "경기",
-  "sigungu": "부천시",
-  "found": "2026-10-21"
- },
- {
   "crew_id": "f0be6c02-e934-11ef-882b-0ab5e9e61fe11",
   "name": "Up - ing [어핑 클라이밍]🎈",
   "url": "https://www.somoim.co.kr/f0be6c02-e934-11ef-882b-0ab5e9e61fe11",
-  "members": 19,
+  "members": 20,
   "sido": "경기",
   "sigungu": "화성시",
   "found": "2026-10-23"
@@ -1051,15 +1051,6 @@
   "found": "2026-11-08"
  },
  {
-  "crew_id": "3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
-  "name": "[신생]해라클라이밍",
-  "url": "https://www.somoim.co.kr/3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
-  "members": 11,
-  "sido": "서울",
-  "sigungu": "마포구",
-  "found": "2026-11-29"
- },
- {
   "crew_id": "0a89054d-0cfd-4491-a376-93620bbf3a861",
   "name": "취미아지트,찰옥수수💛",
   "url": "https://www.somoim.co.kr/0a89054d-0cfd-4491-a376-93620bbf3a861",
@@ -1067,6 +1058,24 @@
   "sido": "서울",
   "sigungu": "동작구",
   "found": "2026-11-05"
+ },
+ {
+  "crew_id": "98c71436-e7de-46b7-8d92-dc989e99e16d1",
+  "name": "CCC | 클크크",
+  "url": "https://www.somoim.co.kr/98c71436-e7de-46b7-8d92-dc989e99e16d1",
+  "members": 11,
+  "sido": "서울",
+  "sigungu": "용산구",
+  "found": "2026-12-10"
+ },
+ {
+  "crew_id": "3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
+  "name": "[신생]해라클라이밍",
+  "url": "https://www.somoim.co.kr/3a87e03a-8c7d-41cd-883d-1f68e390e3a41",
+  "members": 10,
+  "sido": "서울",
+  "sigungu": "마포구",
+  "found": "2026-11-29"
  },
  {
   "crew_id": "8a2acb30-a483-11ee-ae4a-0a7eb2771e991",
@@ -1085,15 +1094,6 @@
   "sido": "경기",
   "sigungu": "수원시",
   "found": "2026-10-21"
- },
- {
-  "crew_id": "98c71436-e7de-46b7-8d92-dc989e99e16d1",
-  "name": "CCC | 클크크",
-  "url": "https://www.somoim.co.kr/98c71436-e7de-46b7-8d92-dc989e99e16d1",
-  "members": 10,
-  "sido": "서울",
-  "sigungu": "용산구",
-  "found": "2026-12-10"
  },
  {
   "crew_id": "93921ef6-2493-11ed-94f4-0a690ce5c1191",
