@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-22",
-  "collected_at": "2026-12-16T04:47+09:00",
+  "collected_at": "2026-12-16T04:52+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -135,7 +135,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "어웨이크(대전)",
-   "seen_at": "04:47:45"
+   "seen_at": "04:53:22"
   },
   {
    "key": "77a2b63f-557d-46b7-9de2-d6b58b587e481|1300|낮클 하자!",
@@ -152,7 +152,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "04:47:39"
+   "seen_at": "04:53:12"
   },
   {
    "key": "6b6a46d2-5c50-11ef-b672-0ac1fc6d3adb1|1800|🍀 2026년 마지막 정모 🍀",
@@ -169,7 +169,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "04:47:29"
+   "seen_at": "04:53:02"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|더클 이수 퇴근클",
@@ -186,7 +186,7 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "04:47:34"
+   "seen_at": "04:53:07"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|화_ 서울숲 클라이밍 잠실점",
@@ -203,7 +203,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "04:47:15"
+   "seen_at": "04:52:47"
   },
   {
    "key": "7ef0d5f6-9e84-11ef-9c06-0af95269a4551|1900|더클사당",
@@ -220,7 +220,7 @@
    "place_type": "암장",
    "gym_id": "SEL-042",
    "gym_name": "더클라임 사당점",
-   "seen_at": "04:47:18"
+   "seen_at": "04:52:50"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1900|알레 강동 퇴근클",
@@ -237,7 +237,7 @@
    "place_type": "암장",
    "gym_id": "SEL-019",
    "gym_name": "알레클라임 강동점",
-   "seen_at": "04:47:34"
+   "seen_at": "04:53:07"
   }
  ]
 }
