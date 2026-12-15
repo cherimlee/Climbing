@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-21",
-  "collected_at": "2026-12-15T17:56+09:00",
+  "collected_at": "2026-12-16T04:47+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -84,7 +84,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "17:56:13"
+   "seen_at": "04:47:24"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일정기모임 서울숲 영등포",
@@ -101,7 +101,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "17:56:07"
+   "seen_at": "04:47:19"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|성수더클",
@@ -118,7 +118,7 @@
    "place_type": "암장",
    "gym_id": "SEL-105",
    "gym_name": "더클라임 성수점",
-   "seen_at": "17:56:22"
+   "seen_at": "04:47:33"
   },
   {
    "key": "74009654-c8be-11ef-b138-0a9849a989e51|1900|수지볼메",
@@ -130,12 +130,12 @@
    "slot": "eve",
    "title": "수지볼메",
    "place_raw": "볼더메이트 수지점",
-   "joined": 2,
+   "joined": 1,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "17:56:14"
+   "seen_at": "04:47:25"
   }
  ]
 }
