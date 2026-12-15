@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-21",
-  "collected_at": "2026-12-15T09:56+09:00",
+  "collected_at": "2026-12-15T14:24+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 2,
    "events_at_gyms": 2,
    "gyms": 2,
-   "joined_total": 11
+   "joined_total": 15
   }
  },
  "gyms": [
@@ -28,7 +28,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 9,
+    "joined": 11,
     "joined_unknown": 0
    },
    "crews": [
@@ -36,7 +36,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 9
+    "joined": 11
    },
    "mix": false
   },
@@ -54,7 +54,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 2,
+    "joined": 4,
     "joined_unknown": 0
    },
    "crews": [
@@ -62,7 +62,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 2
+    "joined": 4
    },
    "mix": false
   }
@@ -78,12 +78,12 @@
    "slot": "eve",
    "title": "월요일정기모임 서울숲 영등포",
    "place_raw": "서울숲 영등포",
-   "joined": 9,
+   "joined": 11,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "09:56:07"
+   "seen_at": "14:24:39"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|성수더클",
@@ -95,12 +95,12 @@
    "slot": "eve",
    "title": "성수더클",
    "place_raw": "더클라임 성수",
-   "joined": 2,
+   "joined": 4,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-105",
    "gym_name": "더클라임 성수점",
-   "seen_at": "09:56:23"
+   "seen_at": "14:24:55"
   }
  ]
 }
