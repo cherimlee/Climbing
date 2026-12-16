@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-21",
-  "collected_at": "2026-12-16T17:56+09:00",
+  "collected_at": "2026-12-16T20:53+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 6,
    "events_at_gyms": 4,
    "gyms": 2,
-   "joined_total": 16
+   "joined_total": 17
   }
  },
  "gyms": [
@@ -23,7 +23,7 @@
    "lng": 126.900243,
    "day": {
     "events": 1,
-    "joined": 3,
+    "joined": 4,
     "joined_unknown": 0
    },
    "eve": {
@@ -38,7 +38,7 @@
    ],
    "total": {
     "events": 3,
-    "joined": 15
+    "joined": 16
    },
    "mix": true
   },
@@ -80,12 +80,12 @@
    "slot": "day",
    "title": "돌아온 리드체험",
    "place_raw": "인천icn 마전역",
-   "joined": 3,
+   "joined": 4,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "17:56:02"
+   "seen_at": "20:53:26"
   },
   {
    "key": "9f93151e-5e78-11ee-8589-0a6f076839211|1600|월욜벙_영등숲 짚라인타러가기",
@@ -97,12 +97,12 @@
    "slot": "day",
    "title": "월욜벙_영등숲 짚라인타러가기",
    "place_raw": "서울숲클라이밍 영등포",
-   "joined": 3,
+   "joined": 4,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "17:56:14"
+   "seen_at": "20:53:37"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일정기모임 서울숲 영등포",
@@ -119,7 +119,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "17:56:08"
+   "seen_at": "20:53:31"
   },
   {
    "key": "74009654-c8be-11ef-b138-0a9849a989e51|1900|수지볼메",
@@ -136,7 +136,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "17:56:14"
+   "seen_at": "20:53:38"
   },
   {
    "key": "7ef0d5f6-9e84-11ef-9c06-0af95269a4551|1900|옵더월 리치로 깨고싶은 사람이 여는벙",
@@ -153,7 +153,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "17:56:07"
+   "seen_at": "20:53:31"
   },
   {
    "key": "4517f26f-7590-4fe5-95d4-939a25129fe71|1900|영🌲",
@@ -170,7 +170,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "17:56:13"
+   "seen_at": "20:53:36"
   }
  ]
 }
