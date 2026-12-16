@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-22",
-  "collected_at": "2026-12-17T04:01+09:00",
+  "collected_at": "2026-12-17T04:08+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -213,7 +213,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "어웨이크(대전)",
-   "seen_at": "04:02:17"
+   "seen_at": "04:09:28"
   },
   {
    "key": "77a2b63f-557d-46b7-9de2-d6b58b587e481|1300|낮클 하자!",
@@ -230,7 +230,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "04:02:12"
+   "seen_at": "04:09:23"
   },
   {
    "key": "fc3513b2-1f5f-11ec-ac6d-0a3c465e1aa31|1400|굿바이을담",
@@ -247,7 +247,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "04:01:45"
+   "seen_at": "04:08:57"
   },
   {
    "key": "617d3002-90c5-4c27-b939-d12ac42b096b1|1400|아프다월",
@@ -264,7 +264,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "04:02:10"
+   "seen_at": "04:09:22"
   },
   {
    "key": "6b6a46d2-5c50-11ef-b672-0ac1fc6d3adb1|1800|🍀 2026년 마지막 정모 🍀",
@@ -281,7 +281,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "04:02:01"
+   "seen_at": "04:09:13"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|더클 이수 퇴근클",
@@ -298,7 +298,7 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "04:02:07"
+   "seen_at": "04:09:18"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|화_ 서울숲 클라이밍 잠실점",
@@ -315,7 +315,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "04:01:47"
+   "seen_at": "04:08:58"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1900|알레 강동 퇴근클",
@@ -332,7 +332,7 @@
    "place_type": "암장",
    "gym_id": "SEL-019",
    "gym_name": "알레클라임 강동점",
-   "seen_at": "04:02:07"
+   "seen_at": "04:09:18"
   },
   {
    "key": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351|1900|화요정모",
@@ -349,7 +349,7 @@
    "place_type": "암장",
    "gym_id": "GGI-106",
    "gym_name": "더렛지 클라이밍",
-   "seen_at": "04:01:48"
+   "seen_at": "04:08:59"
   },
   {
    "key": "7aa183a0-cf4c-11ed-b5d2-0a67493c793b1|1900|12/22 온플릭🤙",
@@ -366,7 +366,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "04:01:48"
+   "seen_at": "04:09:01"
   },
   {
    "key": "7ef0d5f6-9e84-11ef-9c06-0af95269a4551|1900|더클사당",
@@ -383,7 +383,7 @@
    "place_type": "암장",
    "gym_id": "SEL-042",
    "gym_name": "더클라임 사당점",
-   "seen_at": "04:01:49"
+   "seen_at": "04:09:02"
   }
  ]
 }
