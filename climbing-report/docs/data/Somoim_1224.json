@@ -1,19 +1,45 @@
 {
  "meta": {
   "date": "2026-12-24",
-  "collected_at": "2026-12-18T00:14+09:00",
+  "collected_at": "2026-12-18T00:23+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 5,
-   "events_at_gyms": 3,
-   "gyms": 3,
-   "joined_total": 4
+   "events_total": 6,
+   "events_at_gyms": 4,
+   "gyms": 4,
+   "joined_total": 8
   }
  },
  "gyms": [
+  {
+   "gym_id": "SEL-043",
+   "name": "더클라임 신림점",
+   "sido": "서울",
+   "sigungu": "관악구",
+   "lat": 37.482309,
+   "lng": 126.929019,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 4,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "Since 2020 노텐션 클라이밍"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 4
+   },
+   "mix": false
+  },
   {
    "gym_id": "GGI-033",
    "name": "스파이시 클라이밍",
@@ -109,7 +135,7 @@
    "place_type": "암장",
    "gym_id": "SEL-146",
    "gym_name": "손상원 클라이밍짐 을지로점",
-   "seen_at": "00:15:11"
+   "seen_at": "00:23:32"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1430|옾더월 이태원 퇴근클",
@@ -126,7 +152,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:15:17"
+   "seen_at": "00:23:39"
   },
   {
    "key": "4bdc7a00-669d-11ee-bad6-0a9b880726bf1|1800|🌈에어즈락 정모",
@@ -143,7 +169,7 @@
    "place_type": "암장",
    "gym_id": "GGI-109",
    "gym_name": "에어즈락 클라이밍 범계점",
-   "seen_at": "00:14:58"
+   "seen_at": "00:23:21"
   },
   {
    "key": "d43c64ba-097c-11ee-9787-0a22884291a11|1900|🌸2026송년회🌸",
@@ -160,7 +186,24 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "00:15:03"
+   "seen_at": "00:23:26"
+  },
+  {
+   "key": "8cc91a64-a0bc-11ea-8231-0af22038b75a1|1900|🎄트레이닝🎅🏻 - 더클신림",
+   "date": 20261224,
+   "crew_id": "8cc91a64-a0bc-11ea-8231-0af22038b75a1",
+   "crew": "Since 2020 노텐션 클라이밍",
+   "crew_url": "https://www.somoim.co.kr/8cc91a64-a0bc-11ea-8231-0af22038b75a1",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "🎄트레이닝🎅🏻 - 더클신림",
+   "place_raw": "더클신림",
+   "joined": 4,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-043",
+   "gym_name": "더클라임 신림점",
+   "seen_at": "00:23:20"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -177,7 +220,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "00:15:25"
+   "seen_at": "00:23:46"
   }
  ]
 }
