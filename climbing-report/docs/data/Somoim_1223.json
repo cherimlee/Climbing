@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-23",
-  "collected_at": "2026-12-17T04:08+09:00",
+  "collected_at": "2026-12-17T09:56+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 5,
    "events_at_gyms": 5,
    "gyms": 4,
-   "joined_total": 16
+   "joined_total": 17
   }
  },
  "gyms": [
@@ -76,7 +76,7 @@
    "lng": 127.035884,
    "day": {
     "events": 1,
-    "joined": 2,
+    "joined": 3,
     "joined_unknown": 0
    },
    "eve": {
@@ -89,7 +89,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 2
+    "joined": 3
    },
    "mix": false
   },
@@ -136,7 +136,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "04:09:22"
+   "seen_at": "09:56:28"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1400|더클라임 양재 평일 클",
@@ -148,12 +148,12 @@
    "slot": "day",
    "title": "더클라임 양재 평일 클",
    "place_raw": "더클라임 양재",
-   "joined": 2,
+   "joined": 3,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-004",
    "gym_name": "더클라임 양재점",
-   "seen_at": "04:09:27"
+   "seen_at": "09:56:34"
   },
   {
    "key": "9f93151e-5e78-11ee-8589-0a6f076839211|1900|수욜벙_서울숲 구로",
@@ -170,7 +170,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "04:09:08"
+   "seen_at": "09:56:14"
   },
   {
    "key": "635940d4-33a5-11ef-8546-0a89b92bc1151|1900|서울볼더스선유",
@@ -187,7 +187,7 @@
    "place_type": "암장",
    "gym_id": "SEL-127",
    "gym_name": "서울볼더스 선유",
-   "seen_at": "04:09:16"
+   "seen_at": "09:56:21"
   },
   {
    "key": "5fc11836-57bb-4164-843c-dbc1d4c501c51|1900|더 클라임 연남",
@@ -204,7 +204,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "04:09:22"
+   "seen_at": "09:56:27"
   }
  ]
 }
