@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-23",
-  "collected_at": "2026-12-17T15:42+09:00",
+  "collected_at": "2026-12-17T17:56+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 6,
    "events_at_gyms": 6,
    "gyms": 5,
-   "joined_total": 20
+   "joined_total": 21
   }
  },
  "gyms": [
@@ -76,7 +76,7 @@
    "lng": 127.035884,
    "day": {
     "events": 1,
-    "joined": 3,
+    "joined": 4,
     "joined_unknown": 0
    },
    "eve": {
@@ -89,7 +89,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 3
+    "joined": 4
    },
    "mix": false
   },
@@ -162,7 +162,7 @@
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "15:42:35"
+   "seen_at": "17:56:22"
   },
   {
    "key": "617d3002-90c5-4c27-b939-d12ac42b096b1|1200|낮숲",
@@ -179,7 +179,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "15:42:43"
+   "seen_at": "17:56:29"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1400|더클라임 양재 평일 클",
@@ -191,12 +191,12 @@
    "slot": "day",
    "title": "더클라임 양재 평일 클",
    "place_raw": "더클라임 양재",
-   "joined": 3,
+   "joined": 4,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-004",
    "gym_name": "더클라임 양재점",
-   "seen_at": "15:42:48"
+   "seen_at": "17:56:36"
   },
   {
    "key": "9f93151e-5e78-11ee-8589-0a6f076839211|1900|수욜벙_서울숲 구로",
@@ -213,7 +213,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "15:42:26"
+   "seen_at": "17:56:14"
   },
   {
    "key": "635940d4-33a5-11ef-8546-0a89b92bc1151|1900|서울볼더스선유",
@@ -230,7 +230,7 @@
    "place_type": "암장",
    "gym_id": "SEL-127",
    "gym_name": "서울볼더스 선유",
-   "seen_at": "15:42:36"
+   "seen_at": "17:56:23"
   },
   {
    "key": "5fc11836-57bb-4164-843c-dbc1d4c501c51|1900|더 클라임 연남",
@@ -247,7 +247,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "15:42:42"
+   "seen_at": "17:56:29"
   }
  ]
 }
