@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-22",
-  "collected_at": "2026-12-18T14:47+09:00",
+  "collected_at": "2026-12-18T14:58+09:00",
   "crews": 136,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -214,7 +214,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "어웨이크(대전)",
-   "seen_at": "14:48:03"
+   "seen_at": "14:58:49"
   },
   {
    "key": "77a2b63f-557d-46b7-9de2-d6b58b587e481|1300|낮클 하자!",
@@ -231,7 +231,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "14:47:56"
+   "seen_at": "14:58:43"
   },
   {
    "key": "617d3002-90c5-4c27-b939-d12ac42b096b1|1400|아프다월",
@@ -248,7 +248,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "14:47:55"
+   "seen_at": "14:58:42"
   },
   {
    "key": "fc3513b2-1f5f-11ec-ac6d-0a3c465e1aa31|1400|굿바이을담",
@@ -265,7 +265,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "14:47:30"
+   "seen_at": "14:58:17"
   },
   {
    "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1700|이년집(볶음면 먹기)",
@@ -282,7 +282,7 @@
    "place_type": "암장",
    "gym_id": "SEL-040",
    "gym_name": "투이얼즈클라임하우스",
-   "seen_at": "14:47:44"
+   "seen_at": "14:58:31"
   },
   {
    "key": "6b6a46d2-5c50-11ef-b672-0ac1fc6d3adb1|1800|🍀 2026년 마지막 정모 🍀",
@@ -299,7 +299,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "14:47:47"
+   "seen_at": "14:58:33"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|더클 이수 퇴근클",
@@ -316,7 +316,7 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "14:47:52"
+   "seen_at": "14:58:38"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1900|알레 강동 퇴근클",
@@ -333,7 +333,7 @@
    "place_type": "암장",
    "gym_id": "SEL-019",
    "gym_name": "알레클라임 강동점",
-   "seen_at": "14:47:52"
+   "seen_at": "14:58:38"
   },
   {
    "key": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351|1900|화요정모",
@@ -350,7 +350,7 @@
    "place_type": "암장",
    "gym_id": "GGI-106",
    "gym_name": "더렛지 클라이밍",
-   "seen_at": "14:47:34"
+   "seen_at": "14:58:20"
   },
   {
    "key": "5d84d253-d850-4680-8447-fd159c54abb71|1900|신촌 피커스",
@@ -367,7 +367,7 @@
    "place_type": "암장",
    "gym_id": "SEL-095",
    "gym_name": "피커스 신촌점",
-   "seen_at": "14:47:32"
+   "seen_at": "14:58:18"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|화_ 더클라임 이수점",
@@ -384,7 +384,7 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "14:47:32"
+   "seen_at": "14:58:18"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1900|강남 클라이밍파크",
@@ -401,7 +401,7 @@
    "place_type": "암장",
    "gym_id": "SEL-005",
    "gym_name": "클라이밍파크 강남점",
-   "seen_at": "14:47:49"
+   "seen_at": "14:58:35"
   }
  ]
 }
