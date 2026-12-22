@@ -1,19 +1,45 @@
 {
  "meta": {
   "date": "2026-12-25",
-  "collected_at": "2026-12-22T09:56+09:00",
+  "collected_at": "2026-12-22T15:57+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 16,
-   "events_at_gyms": 10,
-   "gyms": 10,
-   "joined_total": 42
+   "events_total": 19,
+   "events_at_gyms": 13,
+   "gyms": 12,
+   "joined_total": 47
   }
  },
  "gyms": [
+  {
+   "gym_id": "SEL-083",
+   "name": "더클라임 연남점",
+   "sido": "서울",
+   "sigungu": "마포구",
+   "lat": 37.557667,
+   "lng": 126.925892,
+   "day": {
+    "events": 1,
+    "joined": 11,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "검정 클라이밍 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 11
+   },
+   "mix": false
+  },
   {
    "gym_id": "GGI-070",
    "name": "킨디클라이밍",
@@ -33,32 +59,6 @@
    },
    "crews": [
     "클라이밍 REDLINE"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 10
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "SEL-083",
-   "name": "더클라임 연남점",
-   "sido": "서울",
-   "sigungu": "마포구",
-   "lat": 37.557667,
-   "lng": 126.925892,
-   "day": {
-    "events": 1,
-    "joined": 10,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "검정 클라이밍 크루"
    ],
    "total": {
     "events": 1,
@@ -100,7 +100,7 @@
    "lat": 37.520567,
    "lng": 126.895005,
    "day": {
-    "events": 1,
+    "events": 2,
     "joined": 4,
     "joined_unknown": 0
    },
@@ -110,10 +110,11 @@
     "joined_unknown": 0
    },
    "crews": [
-    "클라이밍 크루 😊해피니스"
+    "클라이밍 크루 😊해피니스",
+    "락쿤 클라이밍 크루"
    ],
    "total": {
-    "events": 1,
+    "events": 2,
     "joined": 4
    },
    "mix": false
@@ -145,6 +146,58 @@
    "mix": false
   },
   {
+   "gym_id": "SEL-094",
+   "name": "신촌담장",
+   "sido": "서울",
+   "sigungu": "서대문구",
+   "lat": 37.557559,
+   "lng": 126.943174,
+   "day": {
+    "events": 1,
+    "joined": 3,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "JUMP 클라이밍 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 3
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-095",
+   "name": "피커스 신촌점",
+   "sido": "서울",
+   "sigungu": "서대문구",
+   "lat": 37.556562,
+   "lng": 126.940232,
+   "day": {
+    "events": 1,
+    "joined": 3,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "해적 클라이밍 크루 🐧신생크루🐧"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 3
+   },
+   "mix": false
+  },
+  {
    "gym_id": "SEL-036",
    "name": "더클라임 마곡점",
    "sido": "서울",
@@ -171,58 +224,6 @@
    "mix": false
   },
   {
-   "gym_id": "SEL-094",
-   "name": "신촌담장",
-   "sido": "서울",
-   "sigungu": "서대문구",
-   "lat": 37.557559,
-   "lng": 126.943174,
-   "day": {
-    "events": 1,
-    "joined": 2,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "JUMP 클라이밍 크루"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 2
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "SEL-095",
-   "name": "피커스 신촌점",
-   "sido": "서울",
-   "sigungu": "서대문구",
-   "lat": 37.556562,
-   "lng": 126.940232,
-   "day": {
-    "events": 1,
-    "joined": 2,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "해적 클라이밍 크루 🐧신생크루🐧"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 2
-   },
-   "mix": false
-  },
-  {
    "gym_id": "GGI-057",
    "name": "락트리클라이밍 분당",
    "sido": "경기",
@@ -241,6 +242,58 @@
    },
    "crews": [
     "산토끼 크루🥕"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-123",
+   "name": "서울볼더스 목동",
+   "sido": "서울",
+   "sigungu": "양천구",
+   "lat": 37.520608,
+   "lng": 126.872366,
+   "day": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "Marmot 클라이밍⛰️"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-128",
+   "name": "서울숲클라이밍 영등포점",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "lat": 37.517735,
+   "lng": 126.900243,
+   "day": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "온더락클라이밍"
    ],
    "total": {
     "events": 1,
@@ -291,7 +344,7 @@
    "place_type": "암장",
    "gym_id": "GGI-070",
    "gym_name": "킨디클라이밍",
-   "seen_at": "09:56:16"
+   "seen_at": "15:57:30"
   },
   {
    "key": "10252385-bf83-48c3-b16a-b03dcc00e5851|1000|🎄크리스마스에 허브 갈까요?🎅",
@@ -308,7 +361,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "허브클라이밍",
-   "seen_at": "09:56:24"
+   "seen_at": "15:57:40"
   },
   {
    "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1000|더클 문래 🎄🎅🏻",
@@ -325,7 +378,7 @@
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "09:56:15"
+   "seen_at": "15:57:29"
   },
   {
    "key": "498adbc8-103c-44ec-ad12-c9a78cf960321|1100|메리클라임잇🎅🏼",
@@ -337,12 +390,12 @@
    "slot": "day",
    "title": "메리클라임잇🎅🏼",
    "place_raw": "클라임잇 클라이밍 경기 시흥시 배미골",
-   "joined": 2,
+   "joined": 3,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:28"
+   "seen_at": "15:57:45"
   },
   {
    "key": "6f23ac33-b521-4888-9d29-9b17f64f6f701|1200|메리 락트리 클라이밍",
@@ -359,7 +412,7 @@
    "place_type": "암장",
    "gym_id": "GGI-057",
    "gym_name": "락트리클라이밍 분당",
-   "seen_at": "09:56:09"
+   "seen_at": "15:57:23"
   },
   {
    "key": "69a1d498-eebd-4bd0-a88a-8ea33ede5c481|1200|마곡 더클라임 낮클",
@@ -376,7 +429,7 @@
    "place_type": "암장",
    "gym_id": "SEL-036",
    "gym_name": "더클라임 마곡점",
-   "seen_at": "09:56:36"
+   "seen_at": "15:57:53"
   },
   {
    "key": "338f036f-bbbc-4da3-ac20-fc7fed9ae3911|1300|🎄신촌담장🎄",
@@ -388,12 +441,29 @@
    "slot": "day",
    "title": "🎄신촌담장🎄",
    "place_raw": "신촌담장",
-   "joined": 2,
+   "joined": 3,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-094",
    "gym_name": "신촌담장",
-   "seen_at": "09:56:24"
+   "seen_at": "15:57:41"
+  },
+  {
+   "key": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481|1300|크리스마스엔 클라이밍 서볼목동",
+   "date": 20261225,
+   "crew_id": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481",
+   "crew": "Marmot 클라이밍⛰️",
+   "crew_url": "https://www.somoim.co.kr/45643ad0-e1e5-4268-9bc7-7bb9bf055d481",
+   "time": "13:00",
+   "slot": "day",
+   "title": "크리스마스엔 클라이밍 서볼목동",
+   "place_raw": "서울볼더스 목동",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-123",
+   "gym_name": "서울볼더스 목동",
+   "seen_at": "15:57:43"
   },
   {
    "key": "d7471312-29f1-483f-ba28-39846fb49bb41|1400|끄루트를 갈까요 서울볼더스를 갈가요",
@@ -410,7 +480,7 @@
    "place_type": "암장",
    "gym_id": "SEL-104",
    "gym_name": "그루트클라이밍",
-   "seen_at": "09:56:19"
+   "seen_at": "15:57:36"
   },
   {
    "key": "96c52982-522e-11ee-8be7-0a24a87ab69d1|1400|크리스마스 온플릭! 버디 ㄱㄱ",
@@ -427,7 +497,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:20"
+   "seen_at": "15:57:36"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1400|크리스마스 클 피커스 클라이밍 신촌",
@@ -439,12 +509,12 @@
    "slot": "day",
    "title": "크리스마스 클 피커스 클라이밍 신촌",
    "place_raw": "PEAKERS 클라이밍 신촌",
-   "joined": 2,
+   "joined": 3,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-095",
    "gym_name": "피커스 신촌점",
-   "seen_at": "09:56:32"
+   "seen_at": "15:57:49"
   },
   {
    "key": "6a4ba5c2-19cd-11ef-b478-0ab94af1591d1|1400|🎄메리 크리스마스🎄",
@@ -461,7 +531,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:12"
+   "seen_at": "15:57:26"
   },
   {
    "key": "f32bc05e-ac08-11ed-a6b9-0a8401e210771|1400|🎉🎉클쓰마쓰벙🎉🎉",
@@ -473,12 +543,12 @@
    "slot": "day",
    "title": "🎉🎉클쓰마쓰벙🎉🎉",
    "place_raw": "서울 볼더스🎃🎄🎃🎄",
-   "joined": 7,
+   "joined": 8,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:21"
+   "seen_at": "15:57:38"
   },
   {
    "key": "5c682801-1f1d-4579-85ad-90abd45313271|1500|🎄 메리 더클스마스 연남 🎄🧸",
@@ -490,12 +560,12 @@
    "slot": "day",
    "title": "🎄 메리 더클스마스 연남 🎄🧸",
    "place_raw": "더클라임 연남",
-   "joined": 10,
+   "joined": 11,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "09:56:06"
+   "seen_at": "15:57:19"
   },
   {
    "key": "96c52982-522e-11ee-8be7-0a24a87ab69d1|1500|크리스마스 정모",
@@ -512,7 +582,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:20"
+   "seen_at": "15:57:36"
   },
   {
    "key": "b3b82222-c2c6-4b27-86a4-64d50ea7534e1|1500|크리스마스에 같이 놀 사람~🎅🏻✨",
@@ -529,7 +599,41 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:35"
+   "seen_at": "15:57:51"
+  },
+  {
+   "key": "499af0ca-36ac-11ea-a6fe-0ae793f46bf61|1500|크럭스마스🌲",
+   "date": 20261225,
+   "crew_id": "499af0ca-36ac-11ea-a6fe-0ae793f46bf61",
+   "crew": "온더락클라이밍",
+   "crew_url": "https://www.somoim.co.kr/499af0ca-36ac-11ea-a6fe-0ae793f46bf61",
+   "time": "15:00",
+   "slot": "day",
+   "title": "크럭스마스🌲",
+   "place_raw": "영등숲",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-128",
+   "gym_name": "서울숲클라이밍 영등포점",
+   "seen_at": "15:57:22"
+  },
+  {
+   "key": "3c164c92-98d0-496a-a81e-75b4afde2f441|1500|12.25 더클라임 문래점",
+   "date": 20261225,
+   "crew_id": "3c164c92-98d0-496a-a81e-75b4afde2f441",
+   "crew": "락쿤 클라이밍 크루",
+   "crew_url": "https://www.somoim.co.kr/3c164c92-98d0-496a-a81e-75b4afde2f441",
+   "time": "15:00",
+   "slot": "day",
+   "title": "12.25 더클라임 문래점",
+   "place_raw": "당산로 63 1동",
+   "joined": 0,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-125",
+   "gym_name": "더클라임 문래점",
+   "seen_at": "15:57:48"
   },
   {
    "key": "31c39d79-3e52-4578-8433-0de9f3797adc1|1600|캐치스톤",
@@ -546,7 +650,7 @@
    "place_type": "암장",
    "gym_id": "GGI-052",
    "gym_name": "캐치스톤클라이밍짐",
-   "seen_at": "09:56:35"
+   "seen_at": "15:57:52"
   }
  ]
 }
