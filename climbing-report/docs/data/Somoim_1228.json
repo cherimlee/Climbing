@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-28",
-  "collected_at": "2026-12-23T01:11+09:00",
+  "collected_at": "2026-12-23T09:56+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 4,
-   "events_at_gyms": 4,
-   "gyms": 4,
-   "joined_total": 13
+   "events_total": 5,
+   "events_at_gyms": 5,
+   "gyms": 5,
+   "joined_total": 14
   }
  },
  "gyms": [
@@ -63,6 +63,32 @@
    "total": {
     "events": 1,
     "joined": 5
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-042",
+   "name": "더클라임 사당점",
+   "sido": "서울",
+   "sigungu": "관악구",
+   "lat": 37.474479,
+   "lng": 126.98148,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 1,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "💥플래시클라임"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 1
    },
    "mix": false
   },
@@ -121,6 +147,23 @@
  ],
  "events": [
   {
+   "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|더클 사당 퇴근클",
+   "date": 20261228,
+   "crew_id": "54defadc-136d-11f0-bcce-0ac1539a03c91",
+   "crew": "💥플래시클라임",
+   "crew_url": "https://www.somoim.co.kr/54defadc-136d-11f0-bcce-0ac1539a03c91",
+   "time": "18:00",
+   "slot": "eve",
+   "title": "더클 사당 퇴근클",
+   "place_raw": "사당",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-042",
+   "gym_name": "더클라임 사당점",
+   "seen_at": "09:56:25"
+  },
+  {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|월요일 정기모임 더클라임 양재",
    "date": 20261228,
    "crew_id": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1",
@@ -135,7 +178,7 @@
    "place_type": "암장",
    "gym_id": "SEL-004",
    "gym_name": "더클라임 양재점",
-   "seen_at": "01:11:32"
+   "seen_at": "09:56:09"
   },
   {
    "key": "74009654-c8be-11ef-b138-0a9849a989e51|1900|강손짐 월요모임",
@@ -152,7 +195,7 @@
    "place_type": "암장",
    "gym_id": "SEL-098",
    "gym_name": "손상원클라이밍짐 강남점",
-   "seen_at": "01:11:38"
+   "seen_at": "09:56:14"
   },
   {
    "key": "7aa183a0-cf4c-11ed-b5d2-0a67493c793b1|1900|12/28 더클라임 문래",
@@ -169,7 +212,7 @@
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "01:11:29"
+   "seen_at": "09:56:05"
   },
   {
    "key": "2a31550c-b67c-4dde-b6db-a6ed968117ef1|1900|더클라임 이수",
@@ -186,7 +229,7 @@
    "place_type": "암장",
    "gym_id": "SEL-078",
    "gym_name": "더클라임 이수점",
-   "seen_at": "01:11:28"
+   "seen_at": "09:56:03"
   }
  ]
 }

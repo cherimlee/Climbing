@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-29",
-  "collected_at": "2026-12-23T01:11+09:00",
+  "collected_at": "2026-12-23T09:56+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 6,
-   "events_at_gyms": 5,
-   "gyms": 3,
-   "joined_total": 15
+   "events_total": 7,
+   "events_at_gyms": 6,
+   "gyms": 4,
+   "joined_total": 17
   }
  },
  "gyms": [
@@ -93,6 +93,32 @@
     "joined": 4
    },
    "mix": true
+  },
+  {
+   "gym_id": "GGI-106",
+   "name": "더렛지 클라이밍",
+   "sido": "경기",
+   "sigungu": "안양시 동안구",
+   "lat": 37.387452,
+   "lng": 126.945339,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 2,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🐱아냥 클라이밍 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 2
+   },
+   "mix": false
   }
  ],
  "events": [
@@ -111,7 +137,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "01:11:59"
+   "seen_at": "09:56:37"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1300|연말엔 더클 연남으로 낮클",
@@ -128,7 +154,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "01:11:42"
+   "seen_at": "09:56:18"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1500|더클 연남 낮클",
@@ -145,7 +171,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "01:11:44"
+   "seen_at": "09:56:19"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|더클 논현 퇴근클",
@@ -162,7 +188,7 @@
    "place_type": "암장",
    "gym_id": "SEL-097",
    "gym_name": "더클라임 논현점",
-   "seen_at": "01:11:50"
+   "seen_at": "09:56:25"
   },
   {
    "key": "31c39d79-3e52-4578-8433-0de9f3797adc1|1800|허브클라이밍",
@@ -179,7 +205,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "허브클라이밍",
-   "seen_at": "01:11:59"
+   "seen_at": "09:56:37"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|화_ 더클라임 강남점",
@@ -196,7 +222,24 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "01:11:28"
+   "seen_at": "09:56:04"
+  },
+  {
+   "key": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351|1900|화요정모",
+   "date": 20261229,
+   "crew_id": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351",
+   "crew": "🐱아냥 클라이밍 크루",
+   "crew_url": "https://www.somoim.co.kr/79bc86e2-0061-11ee-bf0f-0a6f0f3b09351",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "화요정모",
+   "place_raw": "범계 더렛지",
+   "joined": 2,
+   "capacity": 200,
+   "place_type": "암장",
+   "gym_id": "GGI-106",
+   "gym_name": "더렛지 클라이밍",
+   "seen_at": "09:56:05"
   }
  ]
 }
