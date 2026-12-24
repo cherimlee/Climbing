@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-30",
-  "collected_at": "2026-12-24T15:49+09:00",
+  "collected_at": "2026-12-24T17:56+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 9,
    "events_at_gyms": 7,
    "gyms": 6,
-   "joined_total": 25
+   "joined_total": 26
   }
  },
  "gyms": [
@@ -28,7 +28,7 @@
    },
    "eve": {
     "events": 1,
-    "joined": 7,
+    "joined": 8,
     "joined_unknown": 0
    },
    "crews": [
@@ -36,7 +36,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 7
+    "joined": 8
    },
    "mix": false
   },
@@ -188,7 +188,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "15:50:02"
+   "seen_at": "17:56:23"
   },
   {
    "key": "a5822eb1-893d-4180-87bf-985a1e9aa4b81|1400|에이스",
@@ -205,7 +205,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "15:50:17"
+   "seen_at": "17:56:37"
   },
   {
    "key": "4517f26f-7590-4fe5-95d4-939a25129fe71|1800|더클 강남 !",
@@ -222,7 +222,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "15:49:55"
+   "seen_at": "17:56:14"
   },
   {
    "key": "5fc11836-57bb-4164-843c-dbc1d4c501c51|1800|오프 더 월 이태원 & 망년회",
@@ -239,7 +239,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "15:50:09"
+   "seen_at": "17:56:29"
   },
   {
    "key": "03023df0-d29e-4c82-9984-5bf229444de41|1900|[수요정모] 더렛지",
@@ -256,7 +256,7 @@
    "place_type": "암장",
    "gym_id": "GGI-106",
    "gym_name": "더렛지 클라이밍",
-   "seen_at": "15:49:57"
+   "seen_at": "17:56:18"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1900|2마넌짜리 짚라인타러 영숲",
@@ -273,7 +273,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "15:49:59"
+   "seen_at": "17:56:22"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|강남더클",
@@ -290,7 +290,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "15:50:03"
+   "seen_at": "17:56:24"
   },
   {
    "key": "6430982c-d6d5-11ee-b236-0aeffe46d1c51|1900|2026 마지막 정모) 신림🐰🩷",
@@ -302,12 +302,12 @@
    "slot": "eve",
    "title": "2026 마지막 정모) 신림🐰🩷",
    "place_raw": "더클라임 신림",
-   "joined": 7,
+   "joined": 8,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "15:50:13"
+   "seen_at": "17:56:32"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -324,7 +324,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "15:50:14"
+   "seen_at": "17:56:34"
   }
  ]
 }
