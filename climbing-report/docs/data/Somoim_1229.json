@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2026-12-29",
-  "collected_at": "2026-12-25T09:56+09:00",
+  "collected_at": "2026-12-25T15:48+09:00",
   "crews": 137,
-  "errors": 0,
+  "errors": 1,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
    "events_total": 12,
    "events_at_gyms": 11,
    "gyms": 9,
-   "joined_total": 38
+   "joined_total": 37
   }
  },
  "gyms": [
@@ -37,32 +37,6 @@
    "total": {
     "events": 1,
     "joined": 9
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "GGI-106",
-   "name": "더렛지 클라이밍",
-   "sido": "경기",
-   "sigungu": "안양시 동안구",
-   "lat": 37.387452,
-   "lng": 126.945339,
-   "day": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 1,
-    "joined": 6,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "🐱아냥 클라이밍 크루"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 6
    },
    "mix": false
   },
@@ -112,6 +86,32 @@
    },
    "crews": [
     "Marmot 클라이밍⛰️"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "GGI-106",
+   "name": "더렛지 클라이밍",
+   "sido": "경기",
+   "sigungu": "안양시 동안구",
+   "lat": 37.387452,
+   "lng": 126.945339,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🐱아냥 클라이밍 크루"
    ],
    "total": {
     "events": 1,
@@ -267,7 +267,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "09:56:38"
+   "seen_at": "15:49:20"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1300|연말엔 더클 연남으로 낮클",
@@ -284,7 +284,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "09:56:20"
+   "seen_at": "15:48:58"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1500|더클 연남 낮클",
@@ -301,7 +301,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "09:56:21"
+   "seen_at": "15:48:59"
   },
   {
    "key": "31c39d79-3e52-4578-8433-0de9f3797adc1|1800|허브클라이밍",
@@ -318,7 +318,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "허브클라이밍",
-   "seen_at": "09:56:37"
+   "seen_at": "15:49:19"
   },
   {
    "key": "54defadc-136d-11f0-bcce-0ac1539a03c91|1800|강남 클팍 (논현 아님)",
@@ -335,7 +335,7 @@
    "place_type": "암장",
    "gym_id": "SEL-005",
    "gym_name": "클라이밍파크 강남점",
-   "seen_at": "09:56:27"
+   "seen_at": "15:49:06"
   },
   {
    "key": "45643ad0-e1e5-4268-9bc7-7bb9bf055d481|1830|연말 화요일 퇴근클 잠숲",
@@ -352,7 +352,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "09:56:29"
+   "seen_at": "15:49:08"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|화_ 더클라임 강남점",
@@ -369,7 +369,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "09:56:04"
+   "seen_at": "15:48:42"
   },
   {
    "key": "79bc86e2-0061-11ee-bf0f-0a6f0f3b09351|1900|화요정모",
@@ -381,12 +381,12 @@
    "slot": "eve",
    "title": "화요정모",
    "place_raw": "범계 더렛지",
-   "joined": 6,
+   "joined": 5,
    "capacity": 200,
    "place_type": "암장",
    "gym_id": "GGI-106",
    "gym_name": "더렛지 클라이밍",
-   "seen_at": "09:56:06"
+   "seen_at": "15:48:44"
   },
   {
    "key": "0ecddca1-18ca-48b8-8570-4af0281dbdfe1|1900|을담 라스트 댄스",
@@ -403,7 +403,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "09:56:18"
+   "seen_at": "15:48:57"
   },
   {
    "key": "10252385-bf83-48c3-b16a-b03dcc00e5851|1900|노원 드림캐처💤🌙",
@@ -420,7 +420,7 @@
    "place_type": "암장",
    "gym_id": "SEL-063",
    "gym_name": "드림캐처클라이밍짐",
-   "seen_at": "09:56:26"
+   "seen_at": "15:49:05"
   },
   {
    "key": "93250cb8-cf0d-11ef-9ebb-0a11cf6b2d491|1930|문래",
@@ -437,7 +437,7 @@
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "09:56:27"
+   "seen_at": "15:49:06"
   },
   {
    "key": "25184ef7-8160-4273-a51d-dd2c7da5adf41|2000|티패스 마무리는 온플릭 🍊",
@@ -454,7 +454,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:02"
+   "seen_at": "15:48:40"
   }
  ]
 }
