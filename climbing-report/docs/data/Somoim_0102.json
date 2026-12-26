@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "date": "2027-01-02",
+  "collected_at": "2026-12-27T00:01+09:00",
+  "crews": 137,
+  "errors": 0,
+  "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
+  "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
+  "summary": {
+   "events_total": 6,
+   "events_at_gyms": 4,
+   "gyms": 4,
+   "joined_total": 16
+  }
+ },
+ "gyms": [
+  {
+   "gym_id": "GGI-057",
+   "name": "락트리클라이밍 분당",
+   "sido": "경기",
+   "sigungu": "성남시 분당구",
+   "lat": 37.378832,
+   "lng": 127.113286,
+   "day": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "Corgi 크루 신입 모집"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-128",
+   "name": "서울숲클라이밍 영등포점",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "lat": 37.517735,
+   "lng": 126.900243,
+   "day": {
+    "events": 1,
+    "joined": 4,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🔥신규모집🔥르마 클라이밍 크루"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 4
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-053",
+   "name": "서울숲클라이밍 구로점",
+   "sido": "서울",
+   "sigungu": "구로구",
+   "lat": 37.484927,
+   "lng": 126.896538,
+   "day": {
+    "events": 1,
+    "joined": 4,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🌊락플로우 클라이밍🪨"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 4
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "SEL-143",
+   "name": "피커스 종로점",
+   "sido": "서울",
+   "sigungu": "종로구",
+   "lat": 37.570911,
+   "lng": 126.991397,
+   "day": {
+    "events": 1,
+    "joined": 3,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "오르락내리락 클라이밍🧗‍♂️"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 3
+   },
+   "mix": false
+  }
+ ],
+ "events": [
+  {
+   "key": "635940d4-33a5-11ef-8546-0a89b92bc1151|1300|락트리클라이밍 분당점",
+   "date": 20270102,
+   "crew_id": "635940d4-33a5-11ef-8546-0a89b92bc1151",
+   "crew": "Corgi 크루 신입 모집",
+   "crew_url": "https://www.somoim.co.kr/635940d4-33a5-11ef-8546-0a89b92bc1151",
+   "time": "13:00",
+   "slot": "day",
+   "title": "락트리클라이밍 분당점",
+   "place_raw": "수내역 근처",
+   "joined": 5,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "GGI-057",
+   "gym_name": "락트리클라이밍 분당",
+   "seen_at": "00:01:35"
+  },
+  {
+   "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1400|어거스트",
+   "date": 20270102,
+   "crew_id": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
+   "crew": "클라이밍 크루 😊해피니스",
+   "crew_url": "https://www.somoim.co.kr/fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
+   "time": "14:00",
+   "slot": "day",
+   "title": "어거스트",
+   "place_raw": "어거스트",
+   "joined": 10,
+   "capacity": 20,
+   "place_type": "미상",
+   "gym_id": null,
+   "gym_name": null,
+   "seen_at": "00:01:30"
+  },
+  {
+   "key": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1|1400|새해 첫 원정은 비블럭으로🥷",
+   "date": 20270102,
+   "crew_id": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1",
+   "crew": "플래시⚡️크루 🧗🏃⛰️🎨",
+   "crew_url": "https://www.somoim.co.kr/964c7508-26ba-11ef-8d39-0a7ff4a8d46b1",
+   "time": "14:00",
+   "slot": "day",
+   "title": "새해 첫 원정은 비블럭으로🥷",
+   "place_raw": "비블럭 클라이밍 송도점",
+   "joined": 6,
+   "capacity": 20,
+   "place_type": "목록외암장",
+   "gym_id": null,
+   "gym_name": "비블럭",
+   "seen_at": "00:01:46"
+  },
+  {
+   "key": "d7471312-29f1-483f-ba28-39846fb49bb41|1500|🌳🌴🌲🌳영등포🌳🌴🌲🌳",
+   "date": 20270102,
+   "crew_id": "d7471312-29f1-483f-ba28-39846fb49bb41",
+   "crew": "🔥신규모집🔥르마 클라이밍 크루",
+   "crew_url": "https://www.somoim.co.kr/d7471312-29f1-483f-ba28-39846fb49bb41",
+   "time": "15:00",
+   "slot": "day",
+   "title": "🌳🌴🌲🌳영등포🌳🌴🌲🌳",
+   "place_raw": "서울숲클라이밍 영등포지점",
+   "joined": 4,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-128",
+   "gym_name": "서울숲클라이밍 영등포점",
+   "seen_at": "00:01:33"
+  },
+  {
+   "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1500|어서와 구숲은 처음이지?",
+   "date": 20270102,
+   "crew_id": "26219d50-6fc6-4549-8c87-29680d0af1261",
+   "crew": "🌊락플로우 클라이밍🪨",
+   "crew_url": "https://www.somoim.co.kr/26219d50-6fc6-4549-8c87-29680d0af1261",
+   "time": "15:00",
+   "slot": "day",
+   "title": "어서와 구숲은 처음이지?",
+   "place_raw": "서울숲 구로점",
+   "joined": 4,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-053",
+   "gym_name": "서울숲클라이밍 구로점",
+   "seen_at": "00:01:33"
+  },
+  {
+   "key": "496803bb-1186-44a1-a3c2-adac54fb7d5a1|1500|피커스 클라이밍 종로점",
+   "date": 20270102,
+   "crew_id": "496803bb-1186-44a1-a3c2-adac54fb7d5a1",
+   "crew": "오르락내리락 클라이밍🧗‍♂️",
+   "crew_url": "https://www.somoim.co.kr/496803bb-1186-44a1-a3c2-adac54fb7d5a1",
+   "time": "15:00",
+   "slot": "day",
+   "title": "피커스 클라이밍 종로점",
+   "place_raw": "피커스 클라이밍 종로점",
+   "joined": 3,
+   "capacity": 20,
+   "place_type": "암장",
+   "gym_id": "SEL-143",
+   "gym_name": "피커스 종로점",
+   "seen_at": "00:01:36"
+  }
+ ]
+}
