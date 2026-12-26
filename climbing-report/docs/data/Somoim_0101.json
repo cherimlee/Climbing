@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2027-01-01",
-  "collected_at": "2026-12-26T09:56+09:00",
+  "collected_at": "2026-12-26T15:29+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 2,
    "events_at_gyms": 1,
    "gyms": 1,
-   "joined_total": 8
+   "joined_total": 9
   }
  },
  "gyms": [
@@ -23,7 +23,7 @@
    "lng": 127.000706,
    "day": {
     "events": 1,
-    "joined": 8,
+    "joined": 9,
     "joined_unknown": 0
    },
    "eve": {
@@ -36,7 +36,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 8
+    "joined": 9
    },
    "mix": false
   }
@@ -57,7 +57,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:28"
+   "seen_at": "15:30:28"
   },
   {
    "key": "7ef0d5f6-9e84-11ef-9c06-0af95269a4551|1600|알레혜화",
@@ -69,12 +69,12 @@
    "slot": "day",
    "title": "알레혜화",
    "place_raw": "알레클라임 혜화점",
-   "joined": 8,
+   "joined": 9,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-141",
    "gym_name": "알레클라임 혜화점",
-   "seen_at": "09:56:08"
+   "seen_at": "15:30:08"
   }
  ]
 }
