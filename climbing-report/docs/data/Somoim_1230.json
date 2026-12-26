@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-30",
-  "collected_at": "2026-12-26T15:29+09:00",
+  "collected_at": "2026-12-26T15:47+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 14,
    "events_at_gyms": 12,
    "gyms": 10,
-   "joined_total": 39
+   "joined_total": 40
   }
  },
  "gyms": [
@@ -224,6 +224,32 @@
    "mix": false
   },
   {
+   "gym_id": "SEL-125",
+   "name": "더클라임 문래점",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "lat": 37.520567,
+   "lng": 126.895005,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 2,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "오르렁 클라이밍  🐯"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 2
+   },
+   "mix": false
+  },
+  {
    "gym_id": "SEL-146",
    "name": "손상원 클라이밍짐 을지로점",
    "sido": "서울",
@@ -249,32 +275,6 @@
     "joined": 1
    },
    "mix": true
-  },
-  {
-   "gym_id": "SEL-125",
-   "name": "더클라임 문래점",
-   "sido": "서울",
-   "sigungu": "영등포구",
-   "lat": 37.520567,
-   "lng": 126.895005,
-   "day": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 1,
-    "joined": 1,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "오르렁 클라이밍  🐯"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 1
-   },
-   "mix": false
   }
  ],
  "events": [
@@ -293,7 +293,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "15:30:23"
+   "seen_at": "15:47:26"
   },
   {
    "key": "a5822eb1-893d-4180-87bf-985a1e9aa4b81|1400|에이스",
@@ -310,7 +310,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "15:30:37"
+   "seen_at": "15:47:40"
   },
   {
    "key": "d3609c72-6a8b-4f9a-8ac9-88911cd09ade1|1400|연말을손",
@@ -327,7 +327,7 @@
    "place_type": "암장",
    "gym_id": "SEL-146",
    "gym_name": "손상원 클라이밍짐 을지로점",
-   "seen_at": "15:30:08"
+   "seen_at": "15:47:12"
   },
   {
    "key": "71d78b63-28d8-4c08-8d4b-728be2ddde141|1400|오프더월 평일 낮클",
@@ -344,7 +344,7 @@
    "place_type": "암장",
    "gym_id": "SEL-136",
    "gym_name": "오프더월클라이밍",
-   "seen_at": "15:30:35"
+   "seen_at": "15:47:38"
   },
   {
    "key": "5fc11836-57bb-4164-843c-dbc1d4c501c51|1800|오프 더 월 이태원 & 망년회",
@@ -361,7 +361,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "15:30:29"
+   "seen_at": "15:47:33"
   },
   {
    "key": "03023df0-d29e-4c82-9984-5bf229444de41|1900|[수요정모] 더렛지",
@@ -378,7 +378,7 @@
    "place_type": "암장",
    "gym_id": "GGI-106",
    "gym_name": "더렛지 클라이밍",
-   "seen_at": "15:30:17"
+   "seen_at": "15:47:21"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1900|2마넌짜리 짚라인타러 영숲",
@@ -395,7 +395,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "15:30:20"
+   "seen_at": "15:47:25"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|강남더클",
@@ -412,7 +412,7 @@
    "place_type": "암장",
    "gym_id": "SEL-003",
    "gym_name": "더클라임 강남점",
-   "seen_at": "15:30:24"
+   "seen_at": "15:47:27"
   },
   {
    "key": "6430982c-d6d5-11ee-b236-0aeffe46d1c51|1900|2026 마지막 정모) 신림🐰🩷",
@@ -429,7 +429,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "15:30:32"
+   "seen_at": "15:47:35"
   },
   {
    "key": "10252385-bf83-48c3-b16a-b03dcc00e5851|1900|굿바이 을담🥹🧱",
@@ -446,7 +446,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "15:30:28"
+   "seen_at": "15:47:31"
   },
   {
    "key": "0a3e49e3-8324-4fe5-af76-b266120c33b91|1900|[퇴근클] 을손짐",
@@ -463,7 +463,7 @@
    "place_type": "암장",
    "gym_id": "SEL-146",
    "gym_name": "손상원 클라이밍짐 을지로점",
-   "seen_at": "15:30:39"
+   "seen_at": "15:47:42"
   },
   {
    "key": "9ae395fd-e0f1-4ae1-8a91-19f0f4a59f6d1|1900|더클라임 문래",
@@ -475,12 +475,12 @@
    "slot": "eve",
    "title": "더클라임 문래",
    "place_raw": "더클라임 문래",
-   "joined": 1,
+   "joined": 2,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "15:30:11"
+   "seen_at": "15:47:13"
   },
   {
    "key": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1|1900|임장이 여독 풀러 구숲 출격",
@@ -497,7 +497,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "15:30:35"
+   "seen_at": "15:47:38"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -514,7 +514,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "15:30:33"
+   "seen_at": "15:47:36"
   }
  ]
 }
