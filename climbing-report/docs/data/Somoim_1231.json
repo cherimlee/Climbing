@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-31",
-  "collected_at": "2026-12-27T09:56+09:00",
+  "collected_at": "2026-12-27T15:20+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 17,
    "events_at_gyms": 15,
    "gyms": 12,
-   "joined_total": 51
+   "joined_total": 56
   }
  },
  "gyms": [
@@ -23,7 +23,7 @@
    "lng": 126.896538,
    "day": {
     "events": 1,
-    "joined": 12,
+    "joined": 13,
     "joined_unknown": 0
    },
    "eve": {
@@ -36,9 +36,37 @@
    ],
    "total": {
     "events": 1,
-    "joined": 12
+    "joined": 13
    },
    "mix": false
+  },
+  {
+   "gym_id": "SEL-021",
+   "name": "온플릭클라이밍 천호점",
+   "sido": "서울",
+   "sigungu": "강동구",
+   "lat": 37.540805,
+   "lng": 127.124557,
+   "day": {
+    "events": 2,
+    "joined": 4,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 7,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "JUMP 클라이밍 크루",
+    "다이노 클라이밍 크루",
+    "또라이밍 크루"
+   ],
+   "total": {
+    "events": 3,
+    "joined": 11
+   },
+   "mix": true
   },
   {
    "gym_id": "SEL-128",
@@ -64,34 +92,6 @@
    "total": {
     "events": 2,
     "joined": 11
-   },
-   "mix": true
-  },
-  {
-   "gym_id": "SEL-021",
-   "name": "온플릭클라이밍 천호점",
-   "sido": "서울",
-   "sigungu": "강동구",
-   "lat": 37.540805,
-   "lng": 127.124557,
-   "day": {
-    "events": 2,
-    "joined": 4,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 1,
-    "joined": 4,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "JUMP 클라이밍 크루",
-    "다이노 클라이밍 크루",
-    "또라이밍 크루"
-   ],
-   "total": {
-    "events": 3,
-    "joined": 8
    },
    "mix": true
   },
@@ -182,7 +182,7 @@
    "lng": 127.062647,
    "day": {
     "events": 1,
-    "joined": 2,
+    "joined": 3,
     "joined_unknown": 0
    },
    "eve": {
@@ -195,7 +195,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 2
+    "joined": 3
    },
    "mix": false
   },
@@ -346,7 +346,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:23"
+   "seen_at": "15:20:52"
   },
   {
    "key": "c1fb15d2-2e84-11ec-b271-0acbb058eab51|1400|26년 마지막🧗🏻",
@@ -363,7 +363,7 @@
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:13"
+   "seen_at": "15:20:42"
   },
   {
    "key": "69a1d498-eebd-4bd0-a88a-8ea33ede5c481|1400|일산 더클라임 낮클",
@@ -380,7 +380,7 @@
    "place_type": "암장",
    "gym_id": "GGI-012",
    "gym_name": "더클라임 일산점",
-   "seen_at": "09:56:37"
+   "seen_at": "15:21:05"
   },
   {
    "key": "617d3002-90c5-4c27-b939-d12ac42b096b1|1400|올해 마지막 신림(feat.MJ)",
@@ -397,7 +397,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "09:56:25"
+   "seen_at": "15:20:53"
   },
   {
    "key": "f32bc05e-ac08-11ed-a6b9-0a8401e210771|1400|🎃드림캐쳐🎃",
@@ -409,12 +409,12 @@
    "slot": "day",
    "title": "🎃드림캐쳐🎃",
    "place_raw": "🎃드림캐쳐🎃",
-   "joined": 2,
+   "joined": 3,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-063",
    "gym_name": "드림캐처클라이밍짐",
-   "seen_at": "09:56:23"
+   "seen_at": "15:20:52"
   },
   {
    "key": "d43c64ba-097c-11ee-9787-0a22884291a11|1500|GOODBYE 2026(서울숲 구로)",
@@ -426,12 +426,12 @@
    "slot": "day",
    "title": "GOODBYE 2026(서울숲 구로)",
    "place_raw": "식당 예약을 위해 뒷풀이만 오는",
-   "joined": 12,
+   "joined": 13,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "09:56:10"
+   "seen_at": "15:20:39"
   },
   {
    "key": "9f93151e-5e78-11ee-8589-0a6f076839211|1500|목욜벙_서울숲클라이밍 영등포",
@@ -448,7 +448,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "09:56:13"
+   "seen_at": "15:20:42"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1800|올해마지막 종숲",
@@ -465,7 +465,7 @@
    "place_type": "암장",
    "gym_id": "SEL-140",
    "gym_name": "서울숲클라이밍 종로점",
-   "seen_at": "09:56:21"
+   "seen_at": "15:20:50"
   },
   {
    "key": "7ef0d5f6-9e84-11ef-9c06-0af95269a4551|1800|연말천플릭",
@@ -477,12 +477,12 @@
    "slot": "eve",
    "title": "연말천플릭",
    "place_raw": "온플릭 천호",
-   "joined": 4,
+   "joined": 7,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-021",
    "gym_name": "온플릭클라이밍 천호점",
-   "seen_at": "09:56:06"
+   "seen_at": "15:20:34"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|목_ 서울숲 클라이밍 영등포점",
@@ -499,7 +499,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "09:56:03"
+   "seen_at": "15:20:31"
   },
   {
    "key": "f9553664-80ae-4824-92ec-2e69bd3f9c641|1900|🥔261231 송년회🥳🎉",
@@ -516,7 +516,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:27"
+   "seen_at": "15:20:55"
   },
   {
    "key": "f0961ac3-0f4b-40c7-b329-141c38b16cf41|1900|혜알마감클🔥",
@@ -533,7 +533,7 @@
    "place_type": "암장",
    "gym_id": "SEL-141",
    "gym_name": "알레클라임 혜화점",
-   "seen_at": "09:56:01"
+   "seen_at": "15:20:28"
   },
   {
    "key": "2be2855d-9487-48d2-b58e-989777229ecf1|1900|올해마지막 신담",
@@ -550,7 +550,7 @@
    "place_type": "암장",
    "gym_id": "SEL-094",
    "gym_name": "신촌담장",
-   "seen_at": "09:56:21"
+   "seen_at": "15:20:50"
   },
   {
    "key": "7aa183a0-cf4c-11ed-b5d2-0a67493c793b1|1900|12/31 을담",
@@ -567,7 +567,7 @@
    "place_type": "암장",
    "gym_id": "SEL-147",
    "gym_name": "을지로 담장 클라이밍",
-   "seen_at": "09:56:05"
+   "seen_at": "15:20:33"
   },
   {
    "key": "25184ef7-8160-4273-a51d-dd2c7da5adf41|1900|마지막 티패스 서볼선유",
@@ -584,7 +584,7 @@
    "place_type": "암장",
    "gym_id": "SEL-127",
    "gym_name": "서울볼더스 선유",
-   "seen_at": "09:56:02"
+   "seen_at": "15:20:30"
   },
   {
    "key": "9fb6ab5c-0496-11ec-8d33-0a26f71b196f1|1920|연남 더클라임! 신입/초보모임!",
@@ -601,7 +601,7 @@
    "place_type": "암장",
    "gym_id": "SEL-083",
    "gym_name": "더클라임 연남점",
-   "seen_at": "09:56:01"
+   "seen_at": "15:20:28"
   },
   {
    "key": "10252385-bf83-48c3-b16a-b03dcc00e5851|2000|🍖2026년 마무리 영먕퍄티🎁",
@@ -613,12 +613,12 @@
    "slot": "eve",
    "title": "🍖2026년 마무리 영먕퍄티🎁",
    "place_raw": "장소, 시간 미정",
-   "joined": 11,
+   "joined": 15,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:25"
+   "seen_at": "15:20:53"
   }
  ]
 }

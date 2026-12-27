@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2027-01-02",
-  "collected_at": "2026-12-27T09:56+09:00",
+  "collected_at": "2026-12-27T15:20+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 7,
    "events_at_gyms": 5,
    "gyms": 5,
-   "joined_total": 18
+   "joined_total": 17
   }
  },
  "gyms": [
@@ -127,7 +127,7 @@
    "lng": 127.061795,
    "day": {
     "events": 1,
-    "joined": 2,
+    "joined": 1,
     "joined_unknown": 0
    },
    "eve": {
@@ -140,7 +140,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 2
+    "joined": 1
    },
    "mix": false
   }
@@ -161,7 +161,7 @@
    "place_type": "암장",
    "gym_id": "GGI-057",
    "gym_name": "락트리클라이밍 분당",
-   "seen_at": "09:56:21"
+   "seen_at": "15:20:49"
   },
   {
    "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1400|어거스트",
@@ -178,7 +178,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "09:56:16"
+   "seen_at": "15:20:44"
   },
   {
    "key": "964c7508-26ba-11ef-8d39-0a7ff4a8d46b1|1400|새해 첫 원정은 비블럭으로🥷",
@@ -195,7 +195,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "비블럭",
-   "seen_at": "09:56:33"
+   "seen_at": "15:21:01"
   },
   {
    "key": "d7471312-29f1-483f-ba28-39846fb49bb41|1500|🌳🌴🌲🌳영등포🌳🌴🌲🌳",
@@ -212,7 +212,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "09:56:18"
+   "seen_at": "15:20:47"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1500|어서와 구숲은 처음이지?",
@@ -229,7 +229,7 @@
    "place_type": "암장",
    "gym_id": "SEL-053",
    "gym_name": "서울숲클라이밍 구로점",
-   "seen_at": "09:56:19"
+   "seen_at": "15:20:47"
   },
   {
    "key": "496803bb-1186-44a1-a3c2-adac54fb7d5a1|1500|피커스 클라이밍 종로점",
@@ -246,7 +246,7 @@
    "place_type": "암장",
    "gym_id": "SEL-143",
    "gym_name": "피커스 종로점",
-   "seen_at": "09:56:22"
+   "seen_at": "15:20:50"
   },
   {
    "key": "7aa183a0-cf4c-11ed-b5d2-0a67493c793b1|1500|27/1/2 클투 수원 리드",
@@ -258,12 +258,12 @@
    "slot": "day",
    "title": "27/1/2 클투 수원 리드",
    "place_raw": "클라임투게더 수원",
-   "joined": 2,
+   "joined": 1,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-076",
    "gym_name": "클라임투게더 수원영통센터",
-   "seen_at": "09:56:05"
+   "seen_at": "15:20:33"
   }
  ]
 }
