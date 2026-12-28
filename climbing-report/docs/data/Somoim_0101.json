@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2027-01-01",
-  "collected_at": "2026-12-28T16:15+09:00",
+  "collected_at": "2026-12-28T16:30+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,7 +10,7 @@
    "events_total": 7,
    "events_at_gyms": 3,
    "gyms": 3,
-   "joined_total": 8
+   "joined_total": 9
   }
  },
  "gyms": [
@@ -49,7 +49,7 @@
    "lng": 126.895005,
    "day": {
     "events": 1,
-    "joined": 1,
+    "joined": 2,
     "joined_unknown": 0
    },
    "eve": {
@@ -62,7 +62,7 @@
    ],
    "total": {
     "events": 1,
-    "joined": 1
+    "joined": 2
    },
    "mix": false
   },
@@ -109,7 +109,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "16:15:58"
+   "seen_at": "16:31:12"
   },
   {
    "key": "5d84d253-d850-4680-8447-fd159c54abb71|1200|🎊더클 마곡 New Year🎊",
@@ -126,7 +126,7 @@
    "place_type": "암장",
    "gym_id": "SEL-036",
    "gym_name": "더클라임 마곡점",
-   "seen_at": "16:15:36"
+   "seen_at": "16:30:51"
   },
   {
    "key": "5c682801-1f1d-4579-85ad-90abd45313271|1400|1/1 (금) 햇살맛집 클라임잇 목감",
@@ -143,7 +143,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "16:15:39"
+   "seen_at": "16:30:54"
   },
   {
    "key": "96c52982-522e-11ee-8be7-0a24a87ab69d1|1400|금요일 정모 (신정 휴일)",
@@ -160,7 +160,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "16:15:54"
+   "seen_at": "16:31:08"
   },
   {
    "key": "6a4ba5c2-19cd-11ef-b478-0ab94af1591d1|1400|해피 유희열☀️",
@@ -177,7 +177,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "16:15:45"
+   "seen_at": "16:31:00"
   },
   {
    "key": "c7bf97c2-f8a8-4485-bd47-b3814763c1781|1400|[금] 2026년 고생했어 문래에서봐",
@@ -189,12 +189,12 @@
    "slot": "day",
    "title": "[금] 2026년 고생했어 문래에서봐",
    "place_raw": "더클라임 문래점",
-   "joined": 1,
+   "joined": 2,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "SEL-125",
    "gym_name": "더클라임 문래점",
-   "seen_at": "16:15:50"
+   "seen_at": "16:31:04"
   },
   {
    "key": "31c39d79-3e52-4578-8433-0de9f3797adc1|1400|서울숲 영등포",
@@ -211,7 +211,7 @@
    "place_type": "암장",
    "gym_id": "SEL-128",
    "gym_name": "서울숲클라이밍 영등포점",
-   "seen_at": "16:16:10"
+   "seen_at": "16:31:22"
   }
  ]
 }
