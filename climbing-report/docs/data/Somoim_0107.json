@@ -1,42 +1,42 @@
 {
  "meta": {
   "date": "2027-01-07",
-  "collected_at": "2027-01-01T17:56+09:00",
+  "collected_at": "2027-01-02T01:50+09:00",
   "crews": 137,
-  "errors": 1,
+  "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
-   "events_total": 5,
-   "events_at_gyms": 4,
-   "gyms": 4,
-   "joined_total": 11
+   "events_total": 7,
+   "events_at_gyms": 5,
+   "gyms": 5,
+   "joined_total": 13
   }
  },
  "gyms": [
   {
-   "gym_id": "GGI-033",
-   "name": "스파이시 클라이밍",
-   "sido": "경기",
-   "sigungu": "군포시",
-   "lat": 37.374181,
-   "lng": 126.944906,
+   "gym_id": "SEL-036",
+   "name": "더클라임 마곡점",
+   "sido": "서울",
+   "sigungu": "강서구",
+   "lat": 37.560555,
+   "lng": 126.833891,
    "day": {
+    "events": 1,
+    "joined": 3,
+    "joined_unknown": 0
+   },
+   "eve": {
     "events": 0,
     "joined": 0,
     "joined_unknown": 0
    },
-   "eve": {
-    "events": 1,
-    "joined": 4,
-    "joined_unknown": 0
-   },
    "crews": [
-    "스코빌 클라이밍 크루🔥"
+    "클라이밍 크루 😊해피니스"
    ],
    "total": {
     "events": 1,
-    "joined": 4
+    "joined": 3
    },
    "mix": false
   },
@@ -59,6 +59,32 @@
    },
    "crews": [
     "👑 WEE 클라이밍 크루 👑"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 3
+   },
+   "mix": false
+  },
+  {
+   "gym_id": "GGI-033",
+   "name": "스파이시 클라이밍",
+   "sido": "경기",
+   "sigungu": "군포시",
+   "lat": 37.374181,
+   "lng": 126.944906,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 3,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "스코빌 클라이밍 크루🔥"
    ],
    "total": {
     "events": 1,
@@ -121,6 +147,23 @@
  ],
  "events": [
   {
+   "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1200|더클 마곡",
+   "date": 20270107,
+   "crew_id": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
+   "crew": "클라이밍 크루 😊해피니스",
+   "crew_url": "https://www.somoim.co.kr/fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
+   "time": "12:00",
+   "slot": "day",
+   "title": "더클 마곡",
+   "place_raw": "더클마곡",
+   "joined": 3,
+   "capacity": 10,
+   "place_type": "암장",
+   "gym_id": "SEL-036",
+   "gym_name": "더클라임 마곡점",
+   "seen_at": "01:51:09"
+  },
+  {
    "key": "b61f64d7-d551-4925-b72c-4728827774df1|1800|🩵 더클 신림 🩵",
    "date": 20270107,
    "crew_id": "b61f64d7-d551-4925-b72c-4728827774df1",
@@ -135,7 +178,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "17:56:25"
+   "seen_at": "01:51:18"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1830|서울숲 잠실",
@@ -152,7 +195,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "17:56:19"
+   "seen_at": "01:51:12"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|목_ 더클라임 사당점",
@@ -169,7 +212,7 @@
    "place_type": "암장",
    "gym_id": "SEL-042",
    "gym_name": "더클라임 사당점",
-   "seen_at": "17:56:03"
+   "seen_at": "01:50:54"
   },
   {
    "key": "25204944-2b8c-4226-b509-39997d4601101|1900|손짐 강남",
@@ -181,12 +224,29 @@
    "slot": "eve",
    "title": "손짐 강남",
    "place_raw": "손짐 강남",
-   "joined": 1,
+   "joined": 2,
    "capacity": 20,
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "17:56:01"
+   "seen_at": "01:50:53"
+  },
+  {
+   "key": "498adbc8-103c-44ec-ad12-c9a78cf960321|1900|목블럭🌀",
+   "date": 20270107,
+   "crew_id": "498adbc8-103c-44ec-ad12-c9a78cf960321",
+   "crew": "『클라이밍』 CTC Crew",
+   "crew_url": "https://www.somoim.co.kr/498adbc8-103c-44ec-ad12-c9a78cf960321",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "목블럭🌀",
+   "place_raw": "비블럭 클라이밍 송도점 인천 연수구 ",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "목록외암장",
+   "gym_id": null,
+   "gym_name": "비블럭",
+   "seen_at": "01:51:22"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -198,12 +258,12 @@
    "slot": "eve",
    "title": "슾 고정클",
    "place_raw": "스파이시",
-   "joined": 4,
+   "joined": 3,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "17:56:29"
+   "seen_at": "01:51:22"
   }
  ]
 }
