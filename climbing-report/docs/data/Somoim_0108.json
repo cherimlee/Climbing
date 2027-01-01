@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2027-01-08",
-  "collected_at": "2027-01-02T01:50+09:00",
+  "collected_at": "2027-01-02T01:56+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -83,7 +83,7 @@
    "place_type": "암장",
    "gym_id": "SEL-036",
    "gym_name": "더클라임 마곡점",
-   "seen_at": "01:51:02"
+   "seen_at": "01:56:23"
   },
   {
    "key": "26219d50-6fc6-4549-8c87-29680d0af1261|1900|신입환영회 더클 논현",
@@ -100,7 +100,7 @@
    "place_type": "암장",
    "gym_id": "SEL-097",
    "gym_name": "더클라임 논현점",
-   "seen_at": "01:51:11"
+   "seen_at": "01:56:32"
   },
   {
    "key": "4efb893e-ef0b-11ec-bc5f-0a4a5b28fe051|1930|클하x다이노마이트 정모",
@@ -117,7 +117,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "01:51:11"
+   "seen_at": "01:56:32"
   }
  ]
 }
