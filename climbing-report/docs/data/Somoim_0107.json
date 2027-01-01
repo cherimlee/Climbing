@@ -1,16 +1,16 @@
 {
  "meta": {
   "date": "2027-01-07",
-  "collected_at": "2027-01-01T09:56+09:00",
+  "collected_at": "2027-01-01T16:29+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
   "joined": "정모 카드의 참석 인원(집계 숫자). 이름 등 개인정보 미수집",
   "summary": {
    "events_total": 5,
-   "events_at_gyms": 5,
-   "gyms": 5,
-   "joined_total": 14
+   "events_at_gyms": 4,
+   "gyms": 4,
+   "joined_total": 11
   }
  },
  "gyms": [
@@ -37,32 +37,6 @@
    "total": {
     "events": 1,
     "joined": 4
-   },
-   "mix": false
-  },
-  {
-   "gym_id": "SEL-036",
-   "name": "더클라임 마곡점",
-   "sido": "서울",
-   "sigungu": "강서구",
-   "lat": 37.560555,
-   "lng": 126.833891,
-   "day": {
-    "events": 1,
-    "joined": 3,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "클라이밍 크루 😊해피니스"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 3
    },
    "mix": false
   },
@@ -147,23 +121,6 @@
  ],
  "events": [
   {
-   "key": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1|1200|더클 마곡",
-   "date": 20270107,
-   "crew_id": "fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
-   "crew": "클라이밍 크루 😊해피니스",
-   "crew_url": "https://www.somoim.co.kr/fed8e240-0988-4b6a-8a5d-6eb0f1b37bfe1",
-   "time": "12:00",
-   "slot": "day",
-   "title": "더클 마곡",
-   "place_raw": "더클마곡",
-   "joined": 3,
-   "capacity": 10,
-   "place_type": "암장",
-   "gym_id": "SEL-036",
-   "gym_name": "더클라임 마곡점",
-   "seen_at": "09:56:18"
-  },
-  {
    "key": "b61f64d7-d551-4925-b72c-4728827774df1|1800|🩵 더클 신림 🩵",
    "date": 20270107,
    "crew_id": "b61f64d7-d551-4925-b72c-4728827774df1",
@@ -178,7 +135,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "09:56:27"
+   "seen_at": "16:30:16"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1830|서울숲 잠실",
@@ -195,7 +152,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "09:56:21"
+   "seen_at": "16:30:10"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|목_ 더클라임 사당점",
@@ -212,7 +169,24 @@
    "place_type": "암장",
    "gym_id": "SEL-042",
    "gym_name": "더클라임 사당점",
-   "seen_at": "09:56:04"
+   "seen_at": "16:29:53"
+  },
+  {
+   "key": "25204944-2b8c-4226-b509-39997d4601101|1900|손짐 강남",
+   "date": 20270107,
+   "crew_id": "25204944-2b8c-4226-b509-39997d4601101",
+   "crew": "🌱 MINT 클라이밍",
+   "crew_url": "https://www.somoim.co.kr/25204944-2b8c-4226-b509-39997d4601101",
+   "time": "19:00",
+   "slot": "eve",
+   "title": "손짐 강남",
+   "place_raw": "손짐 강남",
+   "joined": 1,
+   "capacity": 20,
+   "place_type": "미상",
+   "gym_id": null,
+   "gym_name": null,
+   "seen_at": "16:29:52"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -229,7 +203,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "09:56:31"
+   "seen_at": "16:30:20"
   }
  ]
 }
