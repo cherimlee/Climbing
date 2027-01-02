@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2027-01-07",
-  "collected_at": "2027-01-02T16:15+09:00",
+  "collected_at": "2027-01-02T17:56+09:00",
   "crews": 137,
   "errors": 0,
   "slot_rule": "day = 시작 ~16:59, eve = 17:00~",
@@ -10,10 +10,36 @@
    "events_total": 8,
    "events_at_gyms": 6,
    "gyms": 6,
-   "joined_total": 14
+   "joined_total": 18
   }
  },
  "gyms": [
+  {
+   "gym_id": "GGI-039",
+   "name": "픽클라이밍",
+   "sido": "경기",
+   "sigungu": "김포시",
+   "lat": 37.646118,
+   "lng": 126.627535,
+   "day": {
+    "events": 0,
+    "joined": 0,
+    "joined_unknown": 0
+   },
+   "eve": {
+    "events": 1,
+    "joined": 5,
+    "joined_unknown": 0
+   },
+   "crews": [
+    "🦒기린클라이밍🦒"
+   ],
+   "total": {
+    "events": 1,
+    "joined": 5
+   },
+   "mix": false
+  },
   {
    "gym_id": "SEL-036",
    "name": "더클라임 마곡점",
@@ -143,32 +169,6 @@
     "joined": 2
    },
    "mix": false
-  },
-  {
-   "gym_id": "GGI-039",
-   "name": "픽클라이밍",
-   "sido": "경기",
-   "sigungu": "김포시",
-   "lat": 37.646118,
-   "lng": 126.627535,
-   "day": {
-    "events": 0,
-    "joined": 0,
-    "joined_unknown": 0
-   },
-   "eve": {
-    "events": 1,
-    "joined": 1,
-    "joined_unknown": 0
-   },
-   "crews": [
-    "🦒기린클라이밍🦒"
-   ],
-   "total": {
-    "events": 1,
-    "joined": 1
-   },
-   "mix": false
   }
  ],
  "events": [
@@ -187,7 +187,7 @@
    "place_type": "암장",
    "gym_id": "SEL-036",
    "gym_name": "더클라임 마곡점",
-   "seen_at": "16:16:16"
+   "seen_at": "17:56:17"
   },
   {
    "key": "b61f64d7-d551-4925-b72c-4728827774df1|1800|🩵 더클 신림 🩵",
@@ -204,7 +204,7 @@
    "place_type": "암장",
    "gym_id": "SEL-043",
    "gym_name": "더클라임 신림점",
-   "seen_at": "16:16:26"
+   "seen_at": "17:56:25"
   },
   {
    "key": "8bb41720-fc82-11ee-9db1-0a50f190de831|1830|서울숲 잠실",
@@ -221,7 +221,7 @@
    "place_type": "암장",
    "gym_id": "SEL-116",
    "gym_name": "서울숲클라이밍 잠실점",
-   "seen_at": "16:16:18"
+   "seen_at": "17:56:19"
   },
   {
    "key": "6e19e03a-8943-11ee-9c66-0ac1857694111|1900|목_ 더클라임 사당점",
@@ -238,7 +238,7 @@
    "place_type": "암장",
    "gym_id": "SEL-042",
    "gym_name": "더클라임 사당점",
-   "seen_at": "16:15:58"
+   "seen_at": "17:56:03"
   },
   {
    "key": "25204944-2b8c-4226-b509-39997d4601101|1900|손짐 강남",
@@ -255,7 +255,7 @@
    "place_type": "미상",
    "gym_id": null,
    "gym_name": null,
-   "seen_at": "16:15:56"
+   "seen_at": "17:56:02"
   },
   {
    "key": "498adbc8-103c-44ec-ad12-c9a78cf960321|1900|목블럭🌀",
@@ -272,7 +272,7 @@
    "place_type": "목록외암장",
    "gym_id": null,
    "gym_name": "비블럭",
-   "seen_at": "16:16:31"
+   "seen_at": "17:56:30"
   },
   {
    "key": "931fc75f-06f7-4df6-bdd4-5083f032d8b41|1900|1.7 목요일 (정기)",
@@ -284,12 +284,12 @@
    "slot": "eve",
    "title": "1.7 목요일 (정기)",
    "place_raw": "픽 클라이밍",
-   "joined": 1,
+   "joined": 5,
    "capacity": 20,
    "place_type": "암장",
    "gym_id": "GGI-039",
    "gym_name": "픽클라이밍",
-   "seen_at": "16:16:21"
+   "seen_at": "17:56:21"
   },
   {
    "key": "4acf03c3-b5cd-4638-aa71-1dab812dbb2b1|1930|슾 고정클",
@@ -306,7 +306,7 @@
    "place_type": "암장",
    "gym_id": "GGI-033",
    "gym_name": "스파이시 클라이밍",
-   "seen_at": "16:16:30"
+   "seen_at": "17:56:29"
   }
  ]
 }
